@@ -99,7 +99,10 @@
         "Polo T-shirts",
         "V-neck T-shirts",
         "Round-neck T-shirts",
-        "Shirts and blouses"
+        "Shirts and blouses",
+        "Tracksuits",
+        "Hoodies",
+        "Gloves"
       ],
       "url": "https://brandables.africa/shop/"
     },
@@ -110,7 +113,8 @@
         "Backpacks",
         "Grocery bags",
         "Tote bags",
-        "Sling bags"
+        "Sling bags",
+        "Waist bags"
       ],
       "url": "https://brandables.africa/shop/"
     },
@@ -121,7 +125,8 @@
         "Desktop pens",
         "Branded diaries",
         "Notebooks",
-        "Pens"
+        "Pens",
+        "Box files"
       ],
       "url": "https://brandables.africa/shop/"
     },
@@ -129,7 +134,9 @@
       "name": "Merchandise",
       "products": [
         "Umbrellas",
-        "Caps"
+        "Caps",
+        "Beanies",
+        "Water bottles"
       ],
       "url": "https://brandables.africa/shop/"
     },
