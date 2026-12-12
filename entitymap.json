@@ -1,0 +1,244 @@
+{
+  "@context": "https://schema.org",
+  "version": "2026-12-12",
+  "primaryEntity": {
+    "@id": "https://brandables.africa/#organization",
+    "@type": "LocalBusiness",
+    "name": "Brandables International Ltd",
+    "alternateName": "Brandables",
+    "url": "https://brandables.africa/",
+    "telephone": "+254737949493",
+    "email": "sales@brandables.africa",
+    "address": {
+      "streetAddress": "54 Nanyuki Road, Industrial Area (opposite Kenya Pipeline HQ)",
+      "addressLocality": "Nairobi",
+      "addressCountry": "KE"
+    },
+    "geo": {
+      "latitude": -1.306315,
+      "longitude": 36.873143
+    },
+    "hasMap": "https://www.google.com/maps?cid=186753370257870975"
+  },
+  "services": [
+    {
+      "@type": "Service",
+      "name": "Corporate apparel",
+      "description": "From executive polo shirts to heavy-duty industrial workwear, finished with high-stitch-count embroidery and durable screen printing.",
+      "keywords": [
+        "Embroidery",
+        "Screen print",
+        "Uniforms"
+      ],
+      "url": "https://brandables.africa/services/"
+    },
+    {
+      "@type": "Service",
+      "name": "Executive gifting",
+      "description": "Premium curated gift sets for board members, clients and employees, laser-engraved and personalised.",
+      "keywords": [
+        "Laser engraving",
+        "Tech kits",
+        "VIP sets"
+      ],
+      "url": "https://brandables.africa/services/"
+    },
+    {
+      "@type": "Service",
+      "name": "Vehicle and large format",
+      "description": "Fleet branding with high-UV-resistant vinyl wraps, plus indoor and outdoor office signage.",
+      "keywords": [
+        "Car wraps",
+        "Banners",
+        "Signage"
+      ],
+      "url": "https://brandables.africa/services/"
+    },
+    {
+      "@type": "Service",
+      "name": "DTF printing",
+      "description": "Direct-to-Film full-colour transfers on almost any fabric, with excellent wash durability.",
+      "keywords": [
+        "Full colour",
+        "High detail",
+        "Agile"
+      ],
+      "url": "https://brandables.africa/services/"
+    },
+    {
+      "@type": "Service",
+      "name": "Promotional merchandise",
+      "description": "Pens, notebooks, bags and drinkware for events, conferences and marketing campaigns.",
+      "keywords": [
+        "Drinkware",
+        "Stationery",
+        "Bulk orders"
+      ],
+      "url": "https://brandables.africa/services/"
+    },
+    {
+      "@type": "Service",
+      "name": "Eco-friendly range",
+      "description": "Sustainable options in bamboo, recycled PET and organic cotton.",
+      "keywords": [
+        "Recycled",
+        "Organic",
+        "Green"
+      ],
+      "url": "https://brandables.africa/services/"
+    }
+  ],
+  "productCategories": [
+    {
+      "name": "Apparel",
+      "products": [
+        "Chef uniforms",
+        "Cleaning uniforms",
+        "Suits",
+        "Hoodies and jumpers",
+        "Polo T-shirts",
+        "V-neck T-shirts",
+        "Round-neck T-shirts",
+        "Shirts and blouses"
+      ],
+      "url": "https://brandables.africa/shop/"
+    },
+    {
+      "name": "Bags",
+      "products": [
+        "Khaki bags",
+        "Backpacks",
+        "Grocery bags",
+        "Tote bags",
+        "Sling bags"
+      ],
+      "url": "https://brandables.africa/shop/"
+    },
+    {
+      "name": "Stationery",
+      "products": [
+        "Books",
+        "Desktop pens",
+        "Branded diaries",
+        "Notebooks",
+        "Pens"
+      ],
+      "url": "https://brandables.africa/shop/"
+    },
+    {
+      "name": "Merchandise",
+      "products": [
+        "Umbrellas",
+        "Caps"
+      ],
+      "url": "https://brandables.africa/shop/"
+    },
+    {
+      "name": "Electronics",
+      "products": [
+        "Speakers",
+        "Phone cases"
+      ],
+      "url": "https://brandables.africa/shop/"
+    }
+  ],
+  "brandingMethods": [
+    "Embroidery",
+    "Screen printing",
+    "DTF printing",
+    "Laser engraving",
+    "Vinyl wraps and large format"
+  ],
+  "places": [
+    {
+      "name": "Nairobi",
+      "type": "City",
+      "country": "Kenya"
+    },
+    {
+      "name": "Industrial Area, Nairobi",
+      "type": "Neighbourhood"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://brandables.africa/",
+      "title": "Brandables International | Branded Uniforms and Merchandise in Nairobi, Kenya",
+      "about": "Branded uniforms, corporate gifts and merchandise made in our own Nairobi workshop. Embroidery, screen printing, DTF and laser engraving. Get a free quote."
+    },
+    {
+      "url": "https://brandables.africa/shop/",
+      "title": "Shop Branded Uniforms, Bags and Corporate Gifts | Brandables Kenya",
+      "about": "Browse uniforms, caps, hoodies, bags, stationery and gifts we can brand with your logo. Add items to a quote list and get pricing from our Nairobi team."
+    },
+    {
+      "url": "https://brandables.africa/services/",
+      "title": "Branding Services in Nairobi: Embroidery, Printing and Engraving | Brandables",
+      "about": "Corporate apparel, executive gifts, vehicle and large-format branding, DTF printing, promotional merchandise and an eco-friendly range, all made in Nairobi."
+    },
+    {
+      "url": "https://brandables.africa/about/",
+      "title": "About Brandables International | Nairobi Branding Workshop",
+      "about": "Meet Brandables International, the Nairobi workshop branding uniforms, merchandise and gifts for banks, universities, NGOs and brands across Africa."
+    },
+    {
+      "url": "https://brandables.africa/contact/",
+      "title": "Contact Brandables | Get a Free Branding Quote in Nairobi",
+      "about": "Request a free quote for branded uniforms, gifts or merchandise. Call +254 737 949 493, chat on WhatsApp or visit our workshop on Nanyuki Road, Nairobi."
+    },
+    {
+      "url": "https://brandables.africa/privacy-policy/",
+      "title": "Privacy Policy | Brandables International",
+      "about": "How Brandables International collects, uses and protects personal data under the Kenya Data Protection Act, 2019."
+    },
+    {
+      "url": "https://brandables.africa/terms/",
+      "title": "Terms of Service | Brandables International",
+      "about": "The terms that apply when you use the Brandables website, request a quote or place an order for branded products in Kenya."
+    },
+    {
+      "url": "https://brandables.africa/cookie-policy/",
+      "title": "Cookie Policy and Settings | Brandables International",
+      "about": "Which cookies brandables.africa uses, why, and how to change your cookie settings at any time."
+    }
+  ],
+  "relations": [
+    {
+      "subject": "Brandables International Ltd",
+      "predicate": "locatedIn",
+      "object": "Nairobi, Kenya"
+    },
+    {
+      "subject": "Brandables International Ltd",
+      "predicate": "offers",
+      "object": [
+        "Corporate apparel",
+        "Executive gifting",
+        "Vehicle and large format",
+        "DTF printing",
+        "Promotional merchandise",
+        "Eco-friendly range"
+      ]
+    },
+    {
+      "subject": "Brandables International Ltd",
+      "predicate": "uses",
+      "object": [
+        "Embroidery",
+        "Screen printing",
+        "DTF printing",
+        "Laser engraving"
+      ]
+    },
+    {
+      "subject": "Brandables International Ltd",
+      "predicate": "serves",
+      "object": [
+        "Banks",
+        "Universities",
+        "NGOs",
+        "Corporate brands"
+      ]
+    }
+  ]
+}

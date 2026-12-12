@@ -1,0 +1,9 @@
+/* TEAM */
+Company: Brandables International Ltd
+Location: Nairobi, Kenya
+Contact: sales@brandables.africa
+
+/* SITE */
+Last update: 2026-12-12
+Language: English
+Standards: HTML5, CSS3, schema.org
