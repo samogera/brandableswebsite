@@ -15,17 +15,17 @@ window.__DC_PAGE={tpl:["\n",["div",{"id":"top","style":"font-family:'Outfit',sys
       ['book', 'Books', 'Stationery', 'branded-notebooks.webp', [S]],
       ['dpen', 'Desktop pens', 'Stationery', 'branded-desktop-pen.webp', [L]],
       ['grocery', 'Grocery bags', 'Bags', 'branded-grocery-bag.webp', [S]],
-      ['polo', 'Polo T-shirts', 'Apparel', '', [E, S, D]],
-      ['vneck', 'V-neck T-shirts', 'Apparel', '', [E, S, D]],
-      ['round', 'Round-neck T-shirts', 'Apparel', '', [E, S, D]],
-      ['shirt', 'Shirts and blouses', 'Apparel', '', [E, D]],
-      ['tote', 'Tote bags', 'Bags', '', [S, D]],
-      ['sling', 'Sling bags', 'Bags', '', [E, S, D]],
-      ['diary', 'Branded diaries', 'Stationery', '', [L, S]],
-      ['notebook', 'Notebooks', 'Stationery', '', [L, S]],
-      ['pen', 'Pens', 'Stationery', '', [L, S]],
-      ['speaker', 'Speakers', 'Electronics', '', [L, S]],
-      ['phone', 'Phone cases', 'Electronics', '', [L, D]]
+      ['polo', 'Polo T-shirts', 'Apparel', 'branded-polo-shirt.webp', [E, S, D]],
+      ['vneck', 'V-neck T-shirts', 'Apparel', 'branded-v-neck-t-shirt.webp', [E, S, D]],
+      ['round', 'Round-neck T-shirts', 'Apparel', 'branded-round-neck-t-shirt.webp', [E, S, D]],
+      ['shirt', 'Shirts and blouses', 'Apparel', 'branded-shirts-and-blouses.webp', [E, D]],
+      ['tote', 'Tote bags', 'Bags', 'branded-tote-bags.webp', [S, D]],
+      ['sling', 'Sling bags', 'Bags', 'branded-sling-bag.webp', [E, S, D]],
+      ['diary', 'Branded diaries', 'Stationery', 'branded-diaries.webp', [L, S]],
+      ['notebook', 'Notebooks', 'Stationery', 'branded-leather-notebook.webp', [L, S]],
+      ['pen', 'Pens', 'Stationery', 'branded-pen.webp', [L, S]],
+      ['speaker', 'Speakers', 'Electronics', 'branded-bluetooth-speaker.webp', [L, S]],
+      ['phone', 'Phone cases', 'Electronics', 'branded-phone-cases.webp', [L, D]]
     ];
     const byCat = (c) => P.filter((x) => c === 'All' || x[2] === c);
     const byMethod = (list, m) => list.filter((x) => m === 'Any' || x[4].includes(m));
