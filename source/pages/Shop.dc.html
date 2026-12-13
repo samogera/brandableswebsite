@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brandables, Shop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="color-scheme" content="light only">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>.mburger{list-style:none;width:44px;height:44px;border-radius:22px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .3s}.mburger::-webkit-details-marker{display:none}.mburger span{display:block;width:18px;height:2px;border-radius:2px;background:#0B1654;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s}.mnav[open] .mburger{background:#0B1654}.mnav[open] .mburger span{background:#FFFFFF}.mnav[open] .mburger span:first-child{transform:translateY(4px) rotate(45deg)}.mnav[open] .mburger span:last-child{transform:translateY(-4px) rotate(-45deg)}.msheet{position:fixed;left:0;right:0;top:84px;height:calc(100dvh - 84px);background:#FFFFFF;display:flex;flex-direction:column;justify-content:space-between;padding:8px 24px calc(24px + env(safe-area-inset-bottom));overflow-y:auto;animation:msIn .35s cubic-bezier(.2,.8,.2,1)}@keyframes msIn{from{opacity:0;transform:translateY(-10px)}}@keyframes mlIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.mlinks{display:flex;flex-direction:column}.mlinks a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-size:34px;line-height:1.15;font-weight:500;letter-spacing:-.03em;color:#0B1654;border-bottom:1px solid #EEEEF2;opacity:0;animation:mlIn .5s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * 50ms + 60ms)}.mlinks a svg{color:#B9BDD1;transition:transform .25s}.mlinks a:active svg{transform:translateX(5px)}.mlinks a[aria-current]{color:#E0141F}.mlinks a[aria-current] svg{color:#E0141F}.mfoot{display:flex;flex-direction:column;gap:10px;margin-top:28px;opacity:0;animation:mlIn .5s .32s cubic-bezier(.2,.8,.2,1) forwards}.mq-quote{display:flex;align-items:center;justify-content:space-between;height:58px;background:#E0141F;color:#FFFFFF;border-radius:999px;padding:0 8px 0 26px;font-size:17px;font-weight:500}.mq-quote span{width:42px;height:42px;border-radius:21px;background:#FFFFFF;color:#E0141F;display:flex;align-items:center;justify-content:center}.mq-wa{display:flex;align-items:center;justify-content:center;gap:10px;height:58px;border-radius:999px;border:1.5px solid #0B1654;color:#0B1654;font-size:17px;font-weight:500}.mcontact{display:flex;justify-content:center;flex-wrap:wrap;gap:0 20px;margin:6px 0 0;font-size:14px;color:#646985}.mcontact a{color:inherit;padding:8px 0}body:has(.mnav[open]){overflow:hidden}body:has(.mnav[open]) .ck,body:has(.mnav[open]) a[aria-label="Chat on WhatsApp"]{visibility:hidden !important}.site-head:has(.mnav[open]){background:#FFFFFF;-webkit-backdrop-filter:none;backdrop-filter:none}.site-head:has(.mnav[open]) a.mq{opacity:0 !important;visibility:hidden !important}@media (prefers-reduced-motion:reduce){.msheet,.mlinks a,.mfoot{animation:none;opacity:1}}
+body{margin:0;background:#F3F3F5}
+*{font-family:'Outfit',system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+a{color:#0B1654;text-decoration:none}a:hover{color:#E0141F}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mono{font-family:'Outfit',system-ui,sans-serif;font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.pc{transition:transform .25s ease}.pc:hover{transform:translateY(-4px)}
+button{font-family:inherit;cursor:pointer}
+@media (max-width:820px){.wrap{padding:0 18px}.hideSm{display:none !important}.showSm{display:block !important}.h2{font-size:34px !important}}
+.site-head{position:sticky;top:0;z-index:20;background:rgba(243,243,245,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.nav-pill a{padding:10px 18px;border-radius:999px;font-size:14px;color:#0B1654}.nav-pill a:hover{background:#F3F3F5}.mq{display:none}summary::-webkit-details-marker{display:none}@media (max-width:900px){.nav-pill,.nav-cta{display:none !important}.mq{display:flex !important}}.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px}@media (max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1 / -1}}@media (max-width:520px){.fgrid{grid-template-columns:1fr}.ftitle{font-size:34px !important}}
+.fcard{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;padding:56px}@media (max-width:820px){.fcard{padding:32px}.fcard h2{font-size:32px !important}}
+.shop{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:start}.fside{background:#FFFFFF;border-radius:28px;padding:16px;position:sticky;top:96px}.stack{display:flex;flex-direction:column}.stab{font-family:inherit;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;border:0;border-radius:24px 24px 0 0;padding:18px 18px 38px;margin-bottom:-22px;font-size:15px;font-weight:500;text-align:left;position:relative;transition:padding .25s ease}.stab:hover{padding-top:15px;padding-bottom:41px}.spanel{position:relative;z-index:5;background:#F3F3F5;border-radius:24px;padding:16px 12px 12px}.opt{font-family:inherit;cursor:pointer;width:100%;display:flex;align-items:center;gap:12px;height:48px;padding:0 14px 0 8px;border-radius:24px;font-size:14px;font-weight:500;color:#0B1654}.dot{flex:0 0 30px;width:30px;height:30px;border-radius:15px;display:flex;align-items:center;justify-content:center}.grid-wrap{background:#FFFFFF;border-radius:28px;padding:28px}.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 18px}@media (max-width:1180px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pnf,.pnf.solo{grid-column:1 / -1;width:auto}}.pcard{margin:0}.sbar{width:380px}@media (max-width:980px){.srow{width:100%}.sbar{width:100%}}.ptile{position:relative;aspect-ratio:1 / 1;border:1px solid #ECEDF2;border-radius:22px;overflow:hidden;background:#FFFFFF;padding:14px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;transition:border-color .2s ease}.pcard:hover .ptile{border-color:#C9CCDA}.padd{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:19px;font-family:inherit;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .15s ease}.padd:active{transform:scale(.92)}
+@media (max-width:980px){.shop{grid-template-columns:1fr}.fside{position:static}.sh1{font-size:38px !important}}
+@media (max-width:560px){.grid-wrap{padding:16px;border-radius:22px}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.ptile{border-radius:18px;padding:8px}.sh1{font-size:30px !important}}
+.qgrid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px;align-items:start;margin-top:40px}.qhead{display:flex;justify-content:space-between;padding:0 4px 14px;border-bottom:1px solid #DADCE5;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#646985}.qhead span:last-child{width:132px;text-align:center}.qrow{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 4px;border-bottom:1px solid #E6E7EE}.step{flex:0 0 132px;display:flex;align-items:center;justify-content:space-between;height:46px;border-radius:23px;background:#FFFFFF;border:1px solid #E1E2EA;padding:0 4px;box-sizing:border-box}.step button{width:36px;height:36px;border-radius:18px;border:0;background:#F3F3F5;color:#0B1654;font-size:18px;line-height:1;cursor:pointer;font-family:inherit}.step input{width:48px;border:0;outline:none;background:transparent;text-align:center;font-family:inherit;font-size:16px;font-weight:500;color:#0B1654}.qcard{background:#FFFFFF;border-radius:28px;padding:30px;position:sticky;top:96px;box-shadow:0 0 0 1px #ECEDF2}.ql2{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:500;color:#0B1654}.uf2{font-family:inherit;font-size:15px;color:#0B1654;border:1px solid #E1E2EA;border-radius:14px;padding:13px 14px;outline:none;background:#FFFFFF}.uf2:focus{border-color:#0B1654}
+@media (max-width:980px){.qgrid{grid-template-columns:1fr}.qcard{position:static}}
+@media (max-width:560px){.qrow{flex-wrap:wrap}.qhead span:last-child{display:none}.step{margin-left:100px}.qcard{padding:22px}}
+.pgrid{grid-auto-flow:row dense}.pnf{grid-column:span var(--span,2);display:flex;align-items:center;gap:8px;border:2px solid #E0141F;border-radius:22px;background:#FFFFFF;padding:20px 28px 20px 12px;min-height:100%;box-sizing:border-box}.pnf-img{width:42%;max-width:220px;height:auto;flex:0 0 auto}.pnf.solo{grid-column:1 / -1;justify-self:center;width:calc((100% - 36px) * 2 / 3 + 18px)}.pnf.one{flex-direction:column;justify-content:center;text-align:center;padding:20px}.pnf.one .pnf-img{width:56%}.pnf.one .pnf-body h2{font-size:22px !important}.pnf-body{flex:1;min-width:0}.pnf-btn{font-family:inherit;cursor:pointer;text-decoration:none;margin-top:22px;display:inline-flex;align-items:center;gap:12px;height:50px;padding:0 8px 0 22px;border:0;border-radius:25px;background:#E0141F;color:#FFFFFF;font-size:16px;font-weight:500;box-shadow:0 10px 24px rgba(224,20,31,.22)}
+@media (max-width:560px){.pnf{grid-column:1 / -1 !important;width:auto !important;padding:16px;gap:4px}.pnf-img{width:38%}.pnf-body h2{font-size:22px !important}}
+.mchips{display:none}@media (max-width:980px){.fside{display:none !important}.mchips{display:flex;align-items:center;gap:10px;position:sticky;top:84px;z-index:15;padding:10px 0;margin:0 0 14px;background:#F3F3F5;box-shadow:0 0 0 100vmax #F3F3F5;clip-path:inset(0 -100vmax)}.mchips-scroll{flex:1;min-width:0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 88%,transparent)}.mchips-scroll::-webkit-scrollbar{display:none}.chip{flex:0 0 auto;font-family:inherit;cursor:pointer;height:40px;padding:0 14px;border-radius:20px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:7px;white-space:nowrap;transition:background .2s,color .2s}.chip span{font-size:12px;opacity:.55}.chip-q{flex:0 0 auto;font-family:inherit;cursor:pointer;height:40px;padding:0 5px 0 14px;border:0;border-radius:20px;background:#E0141F;color:#FFFFFF;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;white-space:nowrap}.chip-q span{min-width:30px;height:30px;padding:0 6px;box-sizing:border-box;border-radius:15px;background:#FFFFFF;color:#E0141F;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}}
+.hcard{display:flex;align-items:center;gap:36px;background:#FFFFFF;border:2px solid #E0141F;border-radius:28px;padding:28px 56px 28px 32px;box-sizing:border-box;box-shadow:0 24px 60px rgba(11,22,84,.14);scroll-margin-top:110px;color:#0B1654}.hcard-img{width:260px;max-width:34%;height:auto;flex:0 0 auto}.hcard-body{flex:1;min-width:0}.hcard h2{margin:0;font-size:42px;line-height:1.1;letter-spacing:-.025em;font-weight:500;color:#0B1654}@media (max-width:820px){.hcard{gap:20px;padding:24px 28px 24px 20px}.hcard h2{font-size:30px}}@media (max-width:600px){.hcard{flex-direction:column;text-align:center;gap:6px;padding:22px 22px 28px;border-radius:24px}.hcard-img{width:58%;max-width:220px}.hcard h2{font-size:26px}}
+</style>
+</helmet>
+<div id="top" style="font-family:'Outfit',system-ui,sans-serif;color:#0B1654;background:#F3F3F5;-webkit-font-smoothing:antialiased;min-height:100vh">
+
+<header class="site-head">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:12px;height:84px">
+<a href="Main.dc.html" aria-label="Brandables home" style="flex:0 0 auto"><img src="/_blob/cae1affe979879d9d084486da51ee176" alt="Brandables International" style="height:48px;width:auto;display:block"></a>
+<nav class="nav-pill" aria-label="Main" style="display:flex;gap:2px;background:#FFFFFF;border-radius:999px;padding:5px"><a href="Services.dc.html">Services</a><a href="Shop.dc.html" aria-current="page" style="background:#0B1654;color:#FFFFFF;font-weight:500">Shop</a><a href="About.dc.html">About</a><a href="Contact.dc.html">Contact</a></nav>
+<div style="display:flex;align-items:center;gap:8px">
+<a class="nav-cta" href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:10px;background:#E0141F;color:#FFFFFF;padding:6px 6px 6px 20px;border-radius:999px;font-size:14px;font-weight:500">Get a free quote<span style="width:34px;height:34px;border-radius:17px;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E0141F" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a>
+<a class="mq" href="Contact.dc.html" style="display:none;align-items:center;height:44px;padding:0 18px;border-radius:22px;background:#E0141F;color:#FFFFFF;font-size:14px;font-weight:500">Quote</a>
+<details class="mq mnav" style="display:none"><summary class="mburger" aria-label="Menu"><span></span><span></span></summary><div class="msheet"><nav aria-label="Mobile" class="mlinks"><a href="Main.dc.html" style="--i:0">Home<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a href="Services.dc.html" style="--i:1">Services<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a href="Shop.dc.html" style="--i:2" aria-current="page">Shop<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a href="About.dc.html" style="--i:3">About<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a href="Contact.dc.html" style="--i:4">Contact<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></nav><div class="mfoot"><a href="Contact.dc.html" class="mq-quote">Get a free quote<span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a><a href="https://wa.me/254737949493" class="mq-wa"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chat on WhatsApp</a><p class="mcontact"><a href="tel:+254737949493">+254 737 949 493</a><a href="mailto:sales@brandables.africa">sales@brandables.africa</a></p></div></div></details>
+</div>
+</div>
+</header>
+
+<sc-if value="{{browse}}" hint-placeholder-val="{{ true }}">
+<section class="wrap" style="padding-top:56px;padding-bottom:32px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+<h1 class="sh1" style="margin:0;font-size:52px;line-height:1.1;letter-spacing:-.03em;font-weight:500;color:#9A9FB8">{{line1}}<br>{{line2a}}<span style="color:#0B1654">{{line2b}}</span></h1>
+<div class="srow" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+<form role="search" onSubmit="{{noSubmit}}" class="sbar" style="display:flex;align-items:center;gap:8px;height:52px;padding:0 6px 0 18px;border-radius:26px;background:#FFFFFF;border:1px solid #E6E7EE;box-sizing:border-box"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#646985" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" aria-label="Search products" placeholder="Search products, e.g. caps" value="{{q}}" onInput="{{setQ}}" onChange="{{setQ}}" style="flex:1;min-width:0;border:0;outline:none;background:transparent;font-family:inherit;font-size:15px;color:#0B1654"><button type="submit" style="height:40px;padding:0 20px;border-radius:20px;border:0;background:#0B1654;color:#FFFFFF;font-family:inherit;font-size:14px;font-weight:500;cursor:pointer">Search</button></form>
+<label style="position:relative;display:flex;align-items:center;height:52px;padding:0 44px 0 20px;border-radius:26px;background:#FFFFFF;border:1px solid #E6E7EE;font-size:14px;color:#646985">Sort by:&nbsp;<select onChange="{{setSort}}" aria-label="Sort products" style="appearance:none;-webkit-appearance:none;border:0;background:transparent;font-family:inherit;font-size:14px;font-weight:500;color:#0B1654;cursor:pointer;outline:none"><option value="featured">Featured</option><option value="az">Name A to Z</option></select><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#646985" stroke-width="2" stroke-linecap="round" style="position:absolute;right:18px;pointer-events:none"><path d="M6 9l6 6 6-6"></path></svg></label>
+<button type="button" onClick="{{openReview}}" aria-label="Open your quote list" style="position:relative;width:52px;height:52px;border-radius:26px;border:0;background:#FFFFFF;box-shadow:0 0 0 1px #E6E7EE;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B1654" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h11M9 12h11M9 19h11"></path><circle cx="4.5" cy="5" r="1"></circle><circle cx="4.5" cy="12" r="1"></circle><circle cx="4.5" cy="19" r="1"></circle></svg><sc-if value="{{hasItems}}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#E0141F;color:#FFFFFF;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center">{{count}}</span></sc-if></button>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom:48px">
+<div class="mchips" role="toolbar" aria-label="Filter products"><div class="mchips-scroll"><sc-for list="{{chips}}" as="c" hint-placeholder-count="6"><button type="button" class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.label}}<span>{{c.n}}</span></button></sc-for></div><button type="button" class="chip-q" onClick="{{openReview}}" aria-label="Open your quote list">Quote list<span>{{count}}</span></button></div>
+<div class="shop">
+<aside class="fside">
+<div style="padding:6px 6px 16px;font-size:16px;font-weight:500">Filter</div>
+<div class="stack">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="3">
+<button type="button" class="stab" onClick="{{t.pick}}" aria-expanded="{{t.open}}" style="{{t.style}}"><span>{{t.label}}</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="{{t.chev}}"><path d="M6 9l6 6 6-6"></path></svg></button>
+</sc-for>
+<div class="spanel">
+<div style="font-size:15px;font-weight:500;padding:4px 4px 14px">{{panelTitle}}</div>
+<sc-if value="{{showOpts}}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:8px">
+<sc-for list="{{opts}}" as="o" hint-placeholder-count="5">
+<button type="button" class="opt" onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="{{o.style}}"><span class="dot" style="{{o.dot}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span style="flex:1;text-align:left">{{o.label}}</span><span style="font-size:13px;color:#9A9FB8">{{o.n}}</span></button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{showList}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{noItems}}" hint-placeholder-val="{{ true }}"><p style="margin:0;padding:6px 4px 4px;font-size:14px;line-height:1.6;color:#5E6178">Tap the + on any product to add it here. Then send the list and our team will call or message you with a quote.</p></sc-if>
+<sc-if value="{{hasItems}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:8px">
+<sc-for list="{{listItems}}" as="l" hint-placeholder-count="2">
+<div style="display:flex;align-items:center;gap:10px;background:#FFFFFF;border-radius:16px;padding:8px 10px 8px 8px"><span style="width:40px;height:40px;border-radius:12px;background:#F6F7FA;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 40px"><sc-if value="{{l.hasImg}}" hint-placeholder-val="{{ true }}"><img src="{{l.img}}" alt="" style="width:100%;height:100%;object-fit:contain"></sc-if></span><span style="flex:1;font-size:14px;font-weight:500">{{l.name}}</span><button type="button" onClick="{{l.remove}}" aria-label="{{l.removeLabel}}" style="width:30px;height:30px;border-radius:15px;border:0;background:#F3F3F5;color:#0B1654;cursor:pointer;font-size:16px;line-height:1">×</button></div>
+</sc-for>
+</div>
+<button type="button" onClick="{{openReview}}" style="font-family:inherit;cursor:pointer;margin-top:14px;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;height:50px;border:0;border-radius:25px;background:#0B1654;color:#FFFFFF;font-size:15px;font-weight:500">Review and send<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+<a href="{{waHref}}" target="_blank" rel="noopener noreferrer" style="margin-top:8px;display:flex;align-items:center;justify-content:center;gap:10px;height:46px;border-radius:23px;background:#FFFFFF;font-size:14px;font-weight:500"><img src="/_blob/c99db7c41274d470a12b3aa573d9952b" alt="" style="width:20px;height:20px">Or send on WhatsApp</a>
+</sc-if>
+</sc-if>
+</div>
+</div>
+</aside>
+
+<div class="grid-wrap">
+<sc-if value="{{empty}}" hint-placeholder-val="{{ false }}"><div style="padding:80px 20px;text-align:center"><p style="margin:0;font-size:18px;font-weight:500">Nothing matches that yet.</p><p style="margin:8px 0 0;font-size:15px;color:#5E6178">Try another word or category, or just ask us. We brand almost anything.</p></div></sc-if>
+<div class="pgrid">
+<sc-for list="{{itemsHead}}" as="p" hint-placeholder-count="8">
+<article class="pcard">
+<div class="ptile">
+<sc-if value="{{p.hasImg}}" hint-placeholder-val="{{ true }}"><img src="{{p.img}}" alt="{{p.alt}}" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block"></sc-if>
+<sc-if value="{{p.noImg}}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#9A9FB8">{{p.name}}</span></sc-if>
+<button type="button" onClick="{{p.add}}" aria-pressed="{{p.on}}" aria-label="{{p.addLabel}}" class="padd" style="{{p.btn}}">{{p.sign}}</button>
+</div>
+<h2 style="margin:16px 0 0;font-size:16px;line-height:1.3;font-weight:400">{{p.name}}</h2>
+<p style="margin:6px 0 0;font-size:18px;line-height:1.3;font-weight:600;color:#0B1654">Price on request</p>
+</article>
+</sc-for>
+
+<sc-for list="{{itemsTail}}" as="p" hint-placeholder-count="1">
+<article class="pcard">
+<div class="ptile">
+<sc-if value="{{p.hasImg}}" hint-placeholder-val="{{ true }}"><img src="{{p.img}}" alt="{{p.alt}}" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block"></sc-if>
+<sc-if value="{{p.noImg}}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#9A9FB8">{{p.name}}</span></sc-if>
+<button type="button" onClick="{{p.add}}" aria-pressed="{{p.on}}" aria-label="{{p.addLabel}}" class="padd" style="{{p.btn}}">{{p.sign}}</button>
+</div>
+<h2 style="margin:16px 0 0;font-size:16px;line-height:1.3;font-weight:400">{{p.name}}</h2>
+<p style="margin:6px 0 0;font-size:18px;line-height:1.3;font-weight:600;color:#0B1654">Price on request</p>
+</article>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+</sc-if>
+<sc-if value="{{review}}" hint-placeholder-val="{{ false }}">
+<section class="wrap" style="padding-top:56px;padding-bottom:120px">
+<button type="button" onClick="{{backToShop}}" style="font-family:inherit;cursor:pointer;border:0;background:none;padding:0;display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:#0B1654"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B1654" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Continue browsing</button>
+<h1 class="sh1" style="margin:20px 0 0;font-size:52px;line-height:1.1;letter-spacing:-.03em;font-weight:500">Your quote list</h1>
+<p style="margin:10px 0 0;font-size:17px;color:#5E6178">{{reviewSub}}</p>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top:40px;background:#FFFFFF;border-radius:28px;padding:56px 32px;text-align:center">
+<div style="width:64px;height:64px;border-radius:32px;background:#E0141F;margin:0 auto;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></div>
+<h2 style="margin:24px 0 10px;font-size:32px;letter-spacing:-.025em;font-weight:500">Thanks, {{firstName}}. Your request is in.</h2>
+<p style="margin:0 auto;max-width:460px;font-size:16px;line-height:1.6;color:#4A4E66">Expect a call or message from our team on the phone number or email you gave us. We will confirm the details, then send your quote with a price and delivery date. Nothing is made until you approve.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px"><a href="{{waHref}}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 22px;border-radius:999px;border:1.5px solid #DADCE5;font-size:15px;font-weight:500"><img src="/_blob/c99db7c41274d470a12b3aa573d9952b" alt="" style="width:22px;height:22px">Continue on WhatsApp</a><button type="button" onClick="{{startOver}}" style="font-family:inherit;cursor:pointer;height:50px;padding:0 22px;border-radius:999px;border:0;background:#F3F3F5;color:#0B1654;font-size:15px">Back to the shop</button></div>
+</div>
+</sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<div class="qgrid">
+<div class="qlist">
+<div class="qhead"><span>Product</span><span>Quantity</span></div>
+<sc-if value="{{noItems}}" hint-placeholder-val="{{ false }}"><div style="padding:48px 0;text-align:center;border-bottom:1px solid #E6E7EE"><p style="margin:0;font-size:17px;font-weight:500">Your list is empty.</p><p style="margin:8px 0 0;font-size:15px;color:#5E6178">Go back to the shop and tap + on anything you would like branded.</p></div></sc-if>
+<sc-for list="{{listItems}}" as="l" hint-placeholder-count="2">
+<div class="qrow">
+<div style="display:flex;align-items:center;gap:16px;min-width:0">
+<span style="width:84px;height:84px;flex:0 0 84px;border-radius:18px;background:#FFFFFF;border:1px solid #ECEDF2;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:6px;box-sizing:border-box"><sc-if value="{{l.hasImg}}" hint-placeholder-val="{{ true }}"><img src="{{l.img}}" alt="" style="width:100%;height:100%;object-fit:contain"></sc-if></span>
+<div style="min-width:0"><div style="font-size:19px;font-weight:500">{{l.name}}</div><div style="font-size:14px;color:#646985;margin-top:4px">Price on request</div><button type="button" onClick="{{l.remove}}" aria-label="{{l.removeLabel}}" style="font-family:inherit;cursor:pointer;border:0;background:none;padding:0;margin-top:8px;font-size:13px;color:#C2101A;display:inline-flex;align-items:center;gap:5px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>Remove</button></div>
+</div>
+<div class="step"><button type="button" onClick="{{l.dec}}" aria-label="{{l.decLabel}}">−</button><input type="text" inputmode="numeric" aria-label="{{l.qtyLabel}}" value="{{l.qty}}" onInput="{{l.setQty}}" onChange="{{l.setQty}}"><button type="button" onClick="{{l.inc}}" aria-label="{{l.incLabel}}">+</button></div>
+</div>
+</sc-for>
+<p style="margin:18px 0 0;font-size:14px;line-height:1.6;color:#646985">Not sure of the exact number yet? Put your best guess. We will confirm it with you.</p>
+</div>
+<aside class="qcard">
+<h2 style="margin:0;font-size:24px;letter-spacing:-.015em;font-weight:500">Send for a quote</h2>
+<p style="margin:8px 0 0;font-size:14px;line-height:1.55;color:#5E6178">Free, with no payment now. Our team will call or message you to confirm the details.</p>
+<div style="display:flex;flex-direction:column;gap:18px;margin-top:24px">
+<label class="ql2">Your name*<input class="uf2" type="text" placeholder="Jane Wanjiru" value="{{name}}" onInput="{{setName}}" onChange="{{setName}}"></label>
+<label class="ql2">Phone or email*<input class="uf2" type="text" placeholder="So we can reach you" value="{{contact}}" onInput="{{setContact}}" onChange="{{setContact}}"></label>
+<label class="ql2"><span>Company <span style="color:#9A9FB8;font-weight:400">optional</span></span><input class="uf2" type="text" placeholder="Company or organisation" value="{{company}}" onInput="{{setCompany}}" onChange="{{setCompany}}"></label>
+<div><span class="ql2" style="display:block">When do you need it?</span><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><sc-for list="{{whens}}" as="w" hint-placeholder-count="4"><button type="button" onClick="{{w.pick}}" aria-pressed="{{w.on}}" style="font-family:inherit;cursor:pointer;height:38px;padding:0 14px;border-radius:19px;font-size:14px;{{w.style}}">{{w.label}}</button></sc-for></div></div>
+<label class="ql2"><span>Anything else? <span style="color:#9A9FB8;font-weight:400">optional</span></span><textarea class="uf2" rows="2" placeholder="Colours, sizes, logo placement" onInput="{{setNote}}" onChange="{{setNote}}" style="resize:vertical">{{note}}</textarea></label>
+<label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1.5px dashed #C9CCDA;border-radius:14px;font-size:14px;color:#4A4E66;cursor:pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1654" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.5l-8.5 8.5a5 5 0 0 1-7-7L14 5.5a3.5 3.5 0 0 1 5 5L10.5 19a2 2 0 0 1-3-3L15 8.5"></path></svg>Attach your logo <span style="color:#9A9FB8">(optional)</span><input type="file" style="display:none"></label>
+</div>
+<sc-if value="{{showError}}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:14px 0 0;font-size:14px;color:#C2101A">{{err}}</p></sc-if>
+<button type="button" onClick="{{send}}" style="font-family:inherit;cursor:pointer;margin-top:22px;width:100%;height:56px;border:0;border-radius:28px;background:#0B1654;color:#FFFFFF;font-size:16px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:10px">{{sendLabel}}<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+<a href="{{waHref}}" target="_blank" rel="noopener noreferrer" style="margin-top:10px;display:flex;align-items:center;justify-content:center;gap:10px;height:50px;border-radius:25px;border:1.5px solid #E1E2EA;font-size:15px;font-weight:500"><img src="/_blob/c99db7c41274d470a12b3aa573d9952b" alt="" style="width:22px;height:22px">Send on WhatsApp instead</a>
+</aside>
+</div>
+</sc-if>
+</section>
+</sc-if>
+
+
+
+<footer style="background:linear-gradient(#F3F3F5 0 140px,#0B1654 140px);color:#FFFFFF;overflow:hidden">
+<div class="wrap" style="padding-top:24px"><article class="hcard" id="help"><img src="/_blob/0f7bdf9cec70d87b2b194413b2d22470" alt="Cartoon character crying because it cannot find a product" class="hcard-img"><div class="hcard-body"><h2>Didn’t find what you were looking for?<span style="display:block;margin-top:6px;color:#E0141F">Relax, we’ve probably got it.</span></h2><a href="Contact.dc.html" onClick="{{toContact}}" class="pnf-btn">We got you<span aria-hidden="true" style="width:34px;height:34px;border-radius:17px;background:#FFFFFF;color:#E0141F;display:flex;align-items:center;justify-content:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div></article></div>
+<div class="wrap">
+<div class="fgrid" style="padding-top:72px">
+<div class="fbrand" style="display:flex;flex-direction:column;gap:18px">
+<a href="Main.dc.html" aria-label="Brandables home" style="align-self:flex-start"><img src="/_blob/c4c619f3381a293a2dee796bd10cf6ae" alt="Brandables International" style="height:64px;width:auto;display:block"></a>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#C6CBE6;max-width:260px">Uniforms, merchandise and gifts, branded in our own Nairobi workshop.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:15px"><span style="font-size:13px;color:#9AA3D1;margin-bottom:4px">Explore</span><a href="Main.dc.html" style="color:#FFFFFF">Home</a><a href="Services.dc.html" style="color:#FFFFFF">Services</a><a href="About.dc.html" style="color:#FFFFFF">About us</a><a href="Contact.dc.html" style="color:#FFFFFF">Contact</a></div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:15px"><span style="font-size:13px;color:#9AA3D1;margin-bottom:4px">Shop</span><a href="Shop.dc.html?c=Apparel" style="color:#FFFFFF">Apparel and uniforms</a><a href="Shop.dc.html?c=Bags" style="color:#FFFFFF">Bags</a><a href="Shop.dc.html?c=Merchandise" style="color:#FFFFFF">Merchandise</a><a href="Shop.dc.html?c=Stationery" style="color:#FFFFFF">Stationery</a></div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:15px"><span style="font-size:13px;color:#9AA3D1;margin-bottom:4px">Get in touch</span><a href="tel:+254737949493" style="color:#FFFFFF">+254 737 949 493</a><a href="mailto:sales@brandables.africa" style="color:#FFFFFF">sales@brandables.africa</a><span style="line-height:1.5;color:#C6CBE6">54 Nanyuki Road, Industrial Area<br>Opposite Kenya Pipeline HQ, Nairobi</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:56px;font-size:13px;color:#9AA3D1"><span>© 2026 Brandables International Ltd</span><div style="display:flex;flex-wrap:wrap;gap:6px 20px"><a href="Privacy.dc.html" style="color:#C6CBE6;display:inline-block;padding:10px 0">Privacy policy</a><a href="Terms.dc.html" style="color:#C6CBE6;display:inline-block;padding:10px 0">Terms of service</a><a href="Cookies.dc.html" style="color:#C6CBE6;display:inline-block;padding:10px 0">Cookie policy</a><a href="Cookies.dc.html" style="color:#C6CBE6;display:inline-block;padding:10px 0">Cookie settings</a></div><a href="#top" style="color:#FFFFFF">Back to top ↑</a></div>
+</div>
+<div aria-hidden="true" style="font-size:clamp(80px,19vw,290px);line-height:.78;letter-spacing:-.06em;font-weight:600;color:#14205F;text-align:center;margin-top:28px;white-space:nowrap;user-select:none">brandables</div>
+</footer>
+<a href="https://wa.me/254737949493" aria-label="Chat on WhatsApp" style="position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:29px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(11,22,84,.22);z-index:30"><img src="/_blob/c99db7c41274d470a12b3aa573d9952b" alt="" style="width:34px;height:34px"></a>
+<dc-import name="Cookie" hint-size="0px,0px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3700}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { cat: 'All', method: 'Any', open: 'cat', sort: 'featured', added: {}, q: '', view: 'browse', name: '', contact: '', company: '', note: '', when: '', sent: false, err: '' }; }
+  componentDidMount() { try { const c = new URLSearchParams(window.location.search).get('c'); if (['Apparel', 'Bags', 'Stationery', 'Merchandise', 'Electronics'].indexOf(c) > -1) this.setState({ cat: c, open: 'cat' }); } catch (e) {} }
+  renderVals() {
+    const st = this.state;
+    const E = 'Embroidery', S = 'Screen printing', D = 'DTF printing', L = 'Laser engraving';
+    const P = [
+      ['chef', 'Chef uniforms', 'Apparel', '0eeaa5d44961ffe81645c6514abd56d3', [E, S, D]],
+      ['clean', 'Cleaning uniforms', 'Apparel', '900682e031b9ffbaaba7161e427eeeaf', [E, S, D]],
+      ['suit', 'Suits', 'Apparel', '49242acb1d1bf195b3f554e489bc851c', [E]],
+      ['hoodie', 'Hoodies and jumpers', 'Apparel', '47744706fe1cb9b641f4af4043849c79', [E, S, D]],
+      ['umbrella', 'Umbrellas', 'Merchandise', '9849e2f4f1726531035a5e73aab3fd97', [S, D]],
+      ['cap', 'Caps', 'Merchandise', 'cec31e7fd6a04c1f683d0413bc52ba00', [E, S, D]],
+      ['khaki', 'Khaki bags', 'Bags', '29f3fdf5600632d7e0fb95c6112ce42c', [E, S, D]],
+      ['backpack', 'Backpacks', 'Bags', '772d469cfb425d64af31423c21264757', [E, S, D]],
+      ['book', 'Books', 'Stationery', 'b2e26ac06052a884a2186b408e89e251', [S]],
+      ['dpen', 'Desktop pens', 'Stationery', '6b59e35c2c2e43870ef48a25bf0f9898', [L]],
+      ['grocery', 'Grocery bags', 'Bags', 'b516a2a7239a77775f3bb871560e5d0c', [S]],
+      ['polo', 'Polo T-shirts', 'Apparel', '3245c51a3a19f6648df6b765888a5405', [E, S, D]],
+      ['vneck', 'V-neck T-shirts', 'Apparel', 'c1779de5de8834ac725e019e50d2cffc', [E, S, D]],
+      ['round', 'Round-neck T-shirts', 'Apparel', 'b3e7722358c7d36e14e15a0b8d2c563a', [E, S, D]],
+      ['shirt', 'Shirts and blouses', 'Apparel', 'a03e9c0b0408fd3dec7d445eb02d159c', [E, D]],
+      ['tote', 'Tote bags', 'Bags', '94a912467e3e117d74d828f417a88173', [S, D]],
+      ['sling', 'Sling bags', 'Bags', '02696893341d32cc1499ace3156b09b6', [E, S, D]],
+      ['diary', 'Branded diaries', 'Stationery', '3acef458416ff4e2d71f791b2284fd1e', [L, S]],
+      ['notebook', 'Notebooks', 'Stationery', 'dde564d08f0e1b14bfa55143bb7294f9', [L, S]],
+      ['pen', 'Pens', 'Stationery', '4bc687a2f6abe671ec5aa875518dfb3f', [L, S]],
+      ['tracksuit', 'Tracksuits', 'Apparel', '4360240def8c28bbca6a6179c3a66d41', [E, S, D]],
+      ['hoodie2', 'Hoodies', 'Apparel', '9fee8d1dfdf81924a20dbd1a34324a09', [E, S, D]],
+      ['gloves', 'Gloves', 'Apparel', '86199b11082b86e9b9d90c7539a353dd', [E, D]],
+      ['beanie', 'Beanies', 'Merchandise', '594fd57850b5d6b6ede41bf1a6e42ce2', [E]],
+      ['bottle', 'Water bottles', 'Merchandise', '5b1d401a7f369fb6f7c02e6699ee55a3', [L, S]],
+      ['waistbag', 'Waist bags', 'Bags', 'c9e9150584623153a6fe7b8ec5b22c3f', [E, S, D]],
+      ['boxfile', 'Box files', 'Stationery', 'b5c990cf9d594bf378564fe4c84f8081', [S]],
+      ['scarf', 'Scarves', 'Apparel', '6aab83bff99712ba1b08ef3ce7ccb5c8', [E]],
+      ['shorts', 'Shorts', 'Apparel', 'efb69267d6520197e7b8ddc6ac97d9f0', [E, S, D]],
+      ['socks', 'Socks', 'Apparel', '463471355798eb044ecb7117131f0c61', [E, D]],
+      ['shoes', 'Shoes', 'Apparel', '3c21ecac3dd60ae985c2f004b5f86227', [E, D]],
+      ['laptopbag', 'Laptop bags', 'Bags', 'f8e6139c66e704942b2563bc765f9201', [E, S, D]],
+      ['clipboard', 'Clipboards', 'Stationery', '36dc20e20284a7a1fc106b3929d1082d', [S, L]],
+      ['keychain', 'Keychains', 'Merchandise', '5dff1447b41d9a0628022183ecc7cbed', [L]],
+      ['curtain', 'Curtains', 'Merchandise', '6c2fed2676d758354494222a7e193a4f', [S, D]],
+      ['watch', 'Watches', 'Electronics', '6113fdab53e66c02280510788806dc1c', [L]],
+      ['controllers', 'Gaming controllers', 'Electronics', '6ce6b8e085de247886b23e4c4d0e0c6d', [D, L]],
+      ['pccase', 'PC cases', 'Electronics', '4934d70c061d54564e908e852fdcb603', [L, S]],
+      ['jacket', 'Jackets', 'Apparel', '673270eef90e5eab4a8351ee0f5274a2', [E, S, D]],
+      ['slippers', 'Slippers', 'Apparel', 'fc4b7d062a459365ecacf79395d189ba', [E, D]],
+      ['pencil', 'Pencils', 'Stationery', '9e815442099b1e94406689326cf3df38', [S, L]],
+      ['mug', 'Coffee mugs', 'Merchandise', 'f23a5bce32e323825c3b12a513554b72', [S, L]],
+      ['sunglasses', 'Sunglasses', 'Merchandise', 'cf50953f59bdc67e74cea0d2c0fb4250', [S, L]],
+      ['earbudcase', 'Earbud cases', 'Electronics', 'ef5bc1e7ee1077ce0603b0fa795ddced', [D, L]],
+      ['tabletcase', 'Tablet cases', 'Electronics', 'f64b281a80d9604f49eecd2c9577ed59', [D, L]],
+      ['bandana', 'Bandanas', 'Apparel', '3f3bf7dba5b2fbead5003af9417f67ef', [S, D]],
+      ['suitcase', 'Suitcases', 'Bags', 'dcfe4030ce74dbb5ceb450814c4114dd', [S, D, L]],
+      ['wallet', 'Wallets', 'Merchandise', 'b777cad38a8dd0ebd5ab8ffe942d2d68', [L, E]],
+      ['speaker', 'Speakers', 'Electronics', 'd7f9292d44d338a10a86d214c6525a40', [L, S]],
+      ['phone', 'Phone cases', 'Electronics', '063d4e019c2e8fbfe85dbe86d64f00c0', [L, D]]
+    ];
+    const byCat = (c) => P.filter((x) => c === 'All' || x[2] === c);
+    const byMethod = (list, m) => list.filter((x) => m === 'Any' || x[4].includes(m));
+    const qq = st.q.trim().toLowerCase();
+    const byQ = (l) => qq ? l.filter((x) => (x[1] + ' ' + x[2]).toLowerCase().includes(qq)) : l;
+    let list = byQ(byMethod(byCat(st.cat), st.method));
+    if (st.sort === 'az') list = list.slice().sort((a, b) => a[1].localeCompare(b[1]));
+    const added = st.added;
+    const toggle = (k) => () => { const n = { ...this.state.added }; if (n[k]) delete n[k]; else n[k] = 1; this.setState({ added: n }); };
+    const setQty = (k, v) => { const n = { ...this.state.added }; n[k] = v; this.setState({ added: n }); };
+    const top = () => { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} };
+    const items = list.map(([k, name, cat, img, m]) => {
+      const on = !!added[k];
+      return { name, hasImg: !!img, noImg: !img, img: img ? '/_blob/' + img : '', alt: 'Branded ' + name.toLowerCase(), methods: m.join(' · '), on: on ? 'true' : 'false', sign: on ? '✓' : '+', addLabel: (on ? 'Remove ' : 'Add ') + name + (on ? ' from' : ' to') + ' your quote list', add: toggle(k),
+        btn: on ? 'border:0;background:#E0141F;color:#FFFFFF' : 'border:1px solid #E1E2EA;background:#FFFFFF;color:#0B1654' };
+    });
+    const keys = Object.keys(added);
+    const count = keys.length;
+    const tabsDef = [['cat', 'Category', 'background:#0B1654;color:#FFFFFF;z-index:1'], ['list', 'Your quote list' + (count ? ' (' + count + ')' : ''), 'background:#E0141F;color:#FFFFFF;z-index:2']];
+    const tabs = tabsDef.map(([k, label, style]) => ({ label, open: st.open === k ? 'true' : 'false', style, chev: 'transition:transform .25s ease;' + (st.open === k ? 'transform:rotate(180deg)' : ''), pick: () => this.setState({ open: k }) }));
+    const opt = (label, n, on, pick) => ({ label, n, on: on ? 'true' : 'false', pick,
+      style: on ? 'border:1.5px solid #0B1654;background:#FFFFFF' : 'border:1.5px solid transparent;background:#FFFFFF',
+      dot: on ? 'background:#0B1654' : 'background:#F3F3F5' });
+    let opts = [], panelTitle = '';
+    if (st.open === 'cat') {
+      panelTitle = 'Choose a category';
+      opts = ['All', 'Apparel', 'Bags', 'Stationery', 'Merchandise', 'Electronics'].map((c) => opt(c === 'All' ? 'All products' : c, byQ(byMethod(byCat(c), st.method)).length, st.cat === c, () => this.setState({ cat: c })));
+    } else if (st.open === 'method') {
+      panelTitle = 'How you want it branded';
+      opts = ['Any', E, S, D, L].map((m) => opt(m === 'Any' ? 'Any method' : m, byQ(byMethod(byCat(st.cat), m)).length, st.method === m, () => this.setState({ method: m })));
+    } else panelTitle = count ? count + (count === 1 ? ' item' : ' items') + ' ready to send' : 'Your quote list is empty';
+    const chosen = P.filter((x) => added[x[0]]);
+    const ML = ['Hello Brandables, I would like a quote for:'].concat(chosen.map((x) => '- ' + x[1] + (added[x[0]] ? ' x ' + added[x[0]] : '')));
+    if (st.when) ML.push('', 'When I need it: ' + st.when);
+    if (st.note) ML.push('Other details: ' + st.note);
+    const who = []; if (st.name) who.push('Name: ' + st.name); if (st.company) who.push('Company: ' + st.company); if (st.contact) who.push('Phone or email: ' + st.contact);
+    if (who.length) ML.push('', ...who);
+    ML.push('', 'I will share my logo here in the chat.');
+    const msg = ML.join('\n');
+    return {
+      line1: qq ? list.length + (list.length === 1 ? ' product' : ' products') + ' found' : list.length + ' products you can brand,',
+      line2a: qq ? 'for ' : 'in ', line2b: qq ? '“' + st.q.trim() + '”' : (st.cat === 'All' ? 'every category' : st.cat.toLowerCase()),
+      q: st.q, setQ: (e) => this.setState({ q: e.target.value }), noSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); },
+      chips: ['All', 'Apparel', 'Bags', 'Stationery', 'Merchandise', 'Electronics'].map((c) => ({ label: c === 'All' ? 'All' : c, n: byQ(byMethod(byCat(c), st.method)).length, on: st.cat === c ? 'true' : 'false', style: st.cat === c ? 'border:0;background:#0B1654;color:#FFFFFF' : 'border:1px solid #E1E2EA;background:#FFFFFF;color:#0B1654', pick: () => { this.setState({ cat: c }); try { const el = document.querySelector('.shop'); if (el) { const y = el.getBoundingClientRect().top + window.scrollY - 150; if (window.scrollY > y) window.scrollTo({ top: y, behavior: 'smooth' }); } } catch (e) {} } })),
+      tabs, opts, panelTitle, showOpts: st.open !== 'list', showList: st.open === 'list',
+      items, itemsHead: items.slice(0, -1), itemsTail: items.slice(-1), showHelp: list.length > 0, helpStyle: '--span:2', helpClass: list.length % 3 === 1 ? 'pnf' : 'pnf solo',
+      toContact: () => { try { window.sessionStorage.setItem('brandables-start', 'other'); } catch (e) {} },
+      toHelp: () => { try { const el = document.getElementById('help'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} },
+      empty: list.length === 0, count, hasItems: count > 0, noItems: count === 0,
+      listItems: chosen.map((x) => { const k = x[0], q = added[k], num = parseInt(q, 10) || 0; return { name: x[1], methods: x[4].join(' · '), hasImg: !!x[3], img: x[3] ? '/_blob/' + x[3] : '', removeLabel: 'Remove ' + x[1], remove: toggle(k), qty: String(q), qtyLabel: 'Quantity of ' + x[1], decLabel: 'Fewer ' + x[1], incLabel: 'More ' + x[1],
+        dec: () => setQty(k, Math.max(1, num - 1)), inc: () => setQty(k, num + 1), setQty: (e) => setQty(k, e.target.value.replace(/[^0-9]/g, '')) }; }),
+      browse: st.view === 'browse', review: st.view === 'review',
+      reviewSub: count ? count + (count === 1 ? ' product' : ' products') + ' ready for a free quote.' : 'Nothing added yet.',
+      openReview: () => { this.setState({ view: 'review', sent: false }); top(); },
+      backToShop: () => { this.setState({ view: 'browse' }); top(); },
+      startOver: () => { this.setState({ view: 'browse', added: {}, sent: false, note: '', when: '' }); top(); },
+      sent: st.sent, notSent: !st.sent, firstName: (st.name.trim().split(' ')[0] || 'there'),
+      name: st.name, contact: st.contact, company: st.company, note: st.note, err: st.err, showError: !!st.err,
+      setName: (e) => this.setState({ name: e.target.value, err: '' }), setContact: (e) => this.setState({ contact: e.target.value, err: '' }), setCompany: (e) => this.setState({ company: e.target.value }), setNote: (e) => this.setState({ note: e.target.value }),
+      whens: ['As soon as possible', 'Within 2 weeks', 'Within a month', 'Flexible'].map((w) => ({ label: w, on: st.when === w ? 'true' : 'false', pick: () => this.setState({ when: st.when === w ? '' : w }), style: st.when === w ? 'border:1.5px solid #0B1654;background:#0B1654;color:#FFFFFF' : 'border:1.5px solid #E1E2EA;background:#FFFFFF;color:#0B1654' })),
+      sendLabel: st.busy ? 'Sending…' : 'Send quote request',
+      send: () => { if (!count) return this.setState({ err: 'Add at least one product first.' }); if (!st.name.trim() || !st.contact.trim()) return this.setState({ err: 'Please add your name and a phone number or email so we can reach you.' }); if (st.busy) return; this.setState({ busy: true, err: '' });
+        fetch('https://formsubmit.co/ajax/sales@brandables.africa', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(Object.assign({ _subject: 'New quote list (' + count + (count === 1 ? ' item' : ' items') + ') from ' + st.name.trim(), _template: 'table', _captcha: 'false', Name: st.name.trim(), 'Phone or email': st.contact.trim(), Company: st.company.trim() || '-', Request: msg.replace(' here in the chat', ' by email or WhatsApp') }, st.contact.indexOf('@') > -1 ? { email: st.contact.trim() } : {})) })
+          .then((r) => r.json()).then((d) => { if (d && String(d.success) === 'true') { this.setState({ sent: true, busy: false, err: '' }); top(); } else throw new Error('x'); })
+          .catch(() => this.setState({ busy: false, err: 'We could not send that just now. Please use the WhatsApp button, or call +254 737 949 493.' })); },
+      waHref: 'https://wa.me/254737949493?text=' + encodeURIComponent(msg),
+      openList: () => this.setState({ open: 'list' }),
+      setSort: (e) => this.setState({ sort: e.target.value })
+    };
+  }
+}
+</script>
+</body>
+</html>

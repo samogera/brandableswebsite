@@ -1,9 +1,597 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
     {
       "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-page",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-page/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/our-works",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/our-works/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/request-quote",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/request-quote/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/our-services",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/our-services/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/cart/",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout/",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account/",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/recent-products",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/recent-products/",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/home-5",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-5/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy-2",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy-2/",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/refund_returns-2",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/refund_returns-2/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/apparels",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/apparels/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/electronics",
+      "destination": "/shop/?c=Electronics",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/electronics/",
+      "destination": "/shop/?c=Electronics",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/stationery",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/stationery/",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/per-merchandise",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/per-merchandise/",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/bags",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/bags/",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/corporate-merchandise/",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product/shirts-blouse-branding",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/shirts-blouse-branding/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/round-neck-t-shirts",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/round-neck-t-shirts/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/v-necks-t-shirts",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/v-necks-t-shirts/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/polo-t-shirt-branding",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/polo-t-shirt-branding/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/hoodies-jumper-branding",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/hoodies-jumper-branding/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/suits-branding",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/suits-branding/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/cleaning-uniforms-branding",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/cleaning-uniforms-branding/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/chef-uniform-branding",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/chef-uniform-branding/",
+      "destination": "/shop/?c=Apparel",
+      "permanent": true
+    },
+    {
+      "source": "/product/pens-branding",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/pens-branding/",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/note-book-branding",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/note-book-branding/",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/books",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/books/",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/desktop-pen",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/desktop-pen/",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/diaries-branded",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/diaries-branded/",
+      "destination": "/shop/?c=Stationery",
+      "permanent": true
+    },
+    {
+      "source": "/product/backpacks",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/backpacks/",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/grocery-bags",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/grocery-bags/",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/sling-bags",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/sling-bags/",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/tote-bags",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/tote-bags/",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/khaki-bags",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/khaki-bags/",
+      "destination": "/shop/?c=Bags",
+      "permanent": true
+    },
+    {
+      "source": "/product/caps",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product/caps/",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product/umbrellas",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product/umbrellas/",
+      "destination": "/shop/?c=Merchandise",
+      "permanent": true
+    },
+    {
+      "source": "/product/phone-cases",
+      "destination": "/shop/?c=Electronics",
+      "permanent": true
+    },
+    {
+      "source": "/product/phone-cases/",
+      "destination": "/shop/?c=Electronics",
+      "permanent": true
+    },
+    {
+      "source": "/product/speakers",
+      "destination": "/shop/?c=Electronics",
+      "permanent": true
+    },
+    {
+      "source": "/product/speakers/",
+      "destination": "/shop/?c=Electronics",
+      "permanent": true
+    },
+    {
+      "source": "/hello-world",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hello-world/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pros-cons-and-considerations-for-brands",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pros-cons-and-considerations-for-brands/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cooking-combined-with-performance",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cooking-combined-with-performance/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-create-product-pages-that-attract-and-sell",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-create-product-pages-that-attract-and-sell/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/3pl-solutions-what-happens-when-you-need-more",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/3pl-solutions-what-happens-when-you-need-more/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-streetwear-brands-and-sports-teams-score-big-together",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-streetwear-brands-and-sports-teams-score-big-together/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/deion-sanders-game-changing-fashion-venture",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/deion-sanders-game-changing-fashion-venture/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/what-are-people-wearing-in-new-york",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/what-are-people-wearing-in-new-york/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/launching-your-brand-in-30-days-with-scrappy-apparel",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/launching-your-brand-in-30-days-with-scrappy-apparel/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/trend-analysis-high-low-pairings",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/trend-analysis-high-low-pairings/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/the-resurgence-of-oversized-t-shirts",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/the-resurgence-of-oversized-t-shirts/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/retail-quality-vs-promotional-screen-printed-apparel",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/retail-quality-vs-promotional-screen-printed-apparel/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/greatest-sale-in-new-collections",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/greatest-sale-in-new-collections/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug*",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/:slug*",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:rest*",
       "destination": "/",
       "permanent": true
     }
@@ -43,7 +631,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; frame-ancestors 'self'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; frame-src https://www.google.com https://maps.google.com; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; frame-ancestors 'self'; upgrade-insecure-requests"
         }
       ]
     }
