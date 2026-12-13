@@ -1,0 +1,4 @@
+Contact: mailto:sales@brandables.africa
+Expires: 2027-12-12T00:00:00.000Z
+Preferred-Languages: en, sw
+Canonical: https://brandables.africa/.well-known/security.txt
