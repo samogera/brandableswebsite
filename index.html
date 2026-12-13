@@ -38,10 +38,11 @@
 <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap"></noscript>
 <link rel="preload" as="image" href="/assets/img/branded-chef-uniform.webp" fetchpriority="high">
 <style>
-
+.stn::before{content:attr(data-n)}
 body{margin:0;background:#F3F3F5}
 *{font-family:'Outfit',system-ui,sans-serif}
 a{color:#0B1654;text-decoration:none}a:hover{opacity:.85}
@@ -98,7 +99,7 @@ img{max-width:100%;height:auto}
 </div>
 </header>
 <section class="wrap" style="padding-top:96px;padding-bottom:72px;text-align:center">
-<h1 class="h1" style="margin:0 auto;max-width:1040px;font-size:78px;line-height:1.12;letter-spacing:-.035em;font-weight:500">Uniforms <span style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/assets/img/branded-chef-uniform.webp" alt="Branded chef uniform" style="width:100%;height:100%;object-fit:contain;display:block" decoding="async" width="900" height="900"></span> and merch <span style="color:#A3A8C3">that make your</span> <span style="position:relative;display:inline-block;color:#E0141F;margin:0 .22em 0 .18em">brand<svg aria-hidden="true" viewBox="0 0 260 120" preserveAspectRatio="none" style="position:absolute;left:-14%;top:-16%;width:128%;height:132%;overflow:visible"><path d="M40 70 C 30 30, 120 8, 190 18 C 250 28, 262 72, 220 96 C 170 122, 60 118, 26 88 C 8 70, 30 40, 70 30" fill="none" stroke="#E0141F" stroke-width="4" stroke-linecap="round"></path></svg></span> <span style="white-space:nowrap">impossible to miss. <span style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/assets/img/branded-cap.webp" alt="Embroidered cap" style="width:100%;height:100%;object-fit:contain;display:block" decoding="async" width="900" height="900"></span></span></h1>
+<h1 class="h1" style="margin:0 auto;max-width:1040px;font-size:78px;line-height:1.12;letter-spacing:-.035em;font-weight:500">Uniforms <span style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/assets/img/branded-chef-uniform.webp" alt="Branded chef uniform" style="width:100%;height:100%;object-fit:contain;display:block" decoding="async" width="900" height="900"></span> and merch <span style="color:#858AA6">that make your</span> <span style="position:relative;display:inline-block;color:#E0141F;margin:0 .22em 0 .18em">brand<svg aria-hidden="true" viewBox="0 0 260 120" preserveAspectRatio="none" style="position:absolute;left:-14%;top:-16%;width:128%;height:132%;overflow:visible"><path d="M40 70 C 30 30, 120 8, 190 18 C 250 28, 262 72, 220 96 C 170 122, 60 118, 26 88 C 8 70, 30 40, 70 30" fill="none" stroke="#E0141F" stroke-width="4" stroke-linecap="round"></path></svg></span> <span style="white-space:nowrap">impossible to miss. <span style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/assets/img/branded-cap.webp" alt="Embroidered cap" style="width:100%;height:100%;object-fit:contain;display:block" decoding="async" width="900" height="900"></span></span></h1>
 <p style="margin:28px auto 0;max-width:560px;font-size:18px;line-height:1.6;color:#4A4E66">From a handful of polos to a full uniform programme, we design, embroider, print and deliver from our own Nairobi workshop. Right first time, on time, at factory prices.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px">
 <a id="heroCta" href="/contact/" style="display:inline-flex;align-items:center;gap:14px;background:#E0141F;color:#FFFFFF;padding:8px 8px 8px 30px;border-radius:999px;font-size:17px;font-weight:500;box-shadow:0 14px 34px rgba(224,20,31,.28)">Get a free quote<span style="width:44px;height:44px;border-radius:22px;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E0141F" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
@@ -122,7 +123,7 @@ img{max-width:100%;height:auto}
 <div role="tablist" aria-label="Branding methods" style="display:flex;flex-direction:column;gap:6px;margin-top:24px">
 <button type="button" role="tab" aria-selected="true" style="font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;border:0;border-radius:14px;padding:13px 16px;font-size:16px;font-weight:500;background:#0B1654;color:#FFFFFF">Embroidery<span aria-hidden="true" style="font-size:18px;line-height:1">→</span></button><button type="button" role="tab" aria-selected="false" style="font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;border:0;border-radius:14px;padding:13px 16px;font-size:16px;font-weight:500;background:#F3F3F5;color:#0B1654">Screen printing<span aria-hidden="true" style="font-size:18px;line-height:1">→</span></button><button type="button" role="tab" aria-selected="false" style="font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;border:0;border-radius:14px;padding:13px 16px;font-size:16px;font-weight:500;background:#F3F3F5;color:#0B1654">DTF printing<span aria-hidden="true" style="font-size:18px;line-height:1">→</span></button><button type="button" role="tab" aria-selected="false" style="font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;border:0;border-radius:14px;padding:13px 16px;font-size:16px;font-weight:500;background:#F3F3F5;color:#0B1654">Laser engraving<span aria-hidden="true" style="font-size:18px;line-height:1">→</span></button>
 </div>
-<p style="margin:18px 0 0;font-size:13px;color:#7A7F99">Also: large format printing and vehicle wraps.</p>
+<p style="margin:18px 0 0;font-size:13px;color:#646985">Also: large format printing and vehicle wraps.</p>
 </div>
 <div style="background:#F6F7FA;border-radius:22px;display:flex;flex-direction:column;overflow:hidden;min-height:340px">
 <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:20px"><img src="/assets/img/branded-cap.webp" alt="Embroidered cap" style="width:100%;max-width:260px;aspect-ratio:1 / 1;object-fit:contain;mix-blend-mode:multiply" class="rv" decoding="async" loading="lazy" width="900" height="900"></div>
@@ -133,9 +134,9 @@ img{max-width:100%;height:auto}
 <div><h2 style="margin:0;font-size:32px;line-height:1.1;letter-spacing:-.025em;font-weight:500">Not sure what will work?</h2>
 <p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#C6CBE6">We test your product first, free, so the result looks right and lasts.</p></div>
 <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
-<li style="display:flex;align-items:center;gap:14px;background:#14205F;border-radius:16px;padding:14px 16px"><span style="flex:0 0 32px;height:32px;border-radius:16px;background:#E0141F;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">1</span><span style="font-size:15px"><strong style="font-weight:600">Send us the item</strong><br><span style="color:#C6CBE6">or tell us what you want branded</span></span></li>
-<li style="display:flex;align-items:center;gap:14px;background:#14205F;border-radius:16px;padding:14px 16px"><span style="flex:0 0 32px;height:32px;border-radius:16px;background:#FFFFFF;color:#0B1654;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">2</span><span style="font-size:15px"><strong style="font-weight:600">We test the finish</strong><br><span style="color:#C6CBE6">and recommend the best method</span></span></li>
-<li style="display:flex;align-items:center;gap:14px;background:#14205F;border-radius:16px;padding:14px 16px"><span style="flex:0 0 32px;height:32px;border-radius:16px;background:#FFFFFF;color:#0B1654;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">3</span><span style="font-size:15px"><strong style="font-weight:600">You approve a sample</strong><br><span style="color:#C6CBE6">before anything is produced</span></span></li>
+<li style="display:flex;align-items:center;gap:14px;background:#14205F;border-radius:16px;padding:14px 16px"><span style="flex:0 0 32px;height:32px;border-radius:16px;background:#E0141F;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">1</span><span style="font-size:15px"><strong style="font-weight:600">Send us the item</strong><br><span style="color:#C6CBE6;display:inline-block;padding:10px 0">or tell us what you want branded</span></span></li>
+<li style="display:flex;align-items:center;gap:14px;background:#14205F;border-radius:16px;padding:14px 16px"><span style="flex:0 0 32px;height:32px;border-radius:16px;background:#FFFFFF;color:#0B1654;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">2</span><span style="font-size:15px"><strong style="font-weight:600">We test the finish</strong><br><span style="color:#C6CBE6;display:inline-block;padding:10px 0">and recommend the best method</span></span></li>
+<li style="display:flex;align-items:center;gap:14px;background:#14205F;border-radius:16px;padding:14px 16px"><span style="flex:0 0 32px;height:32px;border-radius:16px;background:#FFFFFF;color:#0B1654;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">3</span><span style="font-size:15px"><strong style="font-weight:600">You approve a sample</strong><br><span style="color:#C6CBE6;display:inline-block;padding:10px 0">before anything is produced</span></span></li>
 </ol>
 <a href="/contact/" style="margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:12px;background:#FFFFFF;color:#0B1654;padding:6px 6px 6px 22px;border-radius:999px;font-size:15px;font-weight:500">Ask for a free test<span style="width:38px;height:38px;border-radius:19px;background:#E0141F;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a>
 </div>
@@ -184,25 +185,25 @@ img{max-width:100%;height:auto}
 <div class="g4">
 
 <div>
-<div style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0">01</div>
+<div class="stn" data-n="01" aria-hidden="true" style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0;min-height:72px"></div>
 <h3 style="margin:16px 0 8px;font-size:21px;font-weight:500">Send your logo</h3>
 <p style="margin:0;font-size:15px;line-height:1.6;color:#4A4E66">Tell us what you need, how many and by when. WhatsApp or the quote form both work.</p>
 </div>
 
 <div>
-<div style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0">02</div>
+<div class="stn" data-n="02" aria-hidden="true" style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0;min-height:72px"></div>
 <h3 style="margin:16px 0 8px;font-size:21px;font-weight:500">Approve a sample</h3>
 <p style="margin:0;font-size:15px;line-height:1.6;color:#4A4E66">We test your product, show you a mockup and make a physical sample for sign-off.</p>
 </div>
 
 <div>
-<div style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0">03</div>
+<div class="stn" data-n="03" aria-hidden="true" style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0;min-height:72px"></div>
 <h3 style="margin:16px 0 8px;font-size:21px;font-weight:500">We produce</h3>
 <p style="margin:0;font-size:15px;line-height:1.6;color:#4A4E66">Your order is made in our workshop and every piece is inspected by hand.</p>
 </div>
 
 <div>
-<div style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0">04</div>
+<div class="stn" data-n="04" aria-hidden="true" style="font-size:72px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#E4E6F0;min-height:72px"></div>
 <h3 style="margin:16px 0 8px;font-size:21px;font-weight:500">Delivered to you</h3>
 <p style="margin:0;font-size:15px;line-height:1.6;color:#4A4E66">Packed and delivered to your door, anywhere in Africa.</p>
 </div>
@@ -239,7 +240,7 @@ img{max-width:100%;height:auto}
 <footer style="background:linear-gradient(#F3F3F5 0 140px,#0B1654 140px);color:#FFFFFF;overflow:hidden">
 <div class="wrap" style="padding-top:24px"><div class="fcard" style="background:#E0141F;border-radius:28px;box-shadow:0 24px 60px rgba(224,20,31,.25)">
 <div style="max-width:620px"><h2 style="margin:0;font-size:46px;line-height:1.06;letter-spacing:-.03em;font-weight:500;color:#FFFFFF">Have a launch, event or new team coming up?</h2>
-<p style="margin:16px 0 0;font-size:17px;line-height:1.6;color:#FFE3E5">Send your logo and what you need. We will come back with a quote, a free product analysis and a sample plan.</p></div>
+<p style="margin:16px 0 0;font-size:17px;line-height:1.6;color:#FFFFFF">Send your logo and what you need. We will come back with a quote, a free product analysis and a sample plan.</p></div>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
 <a href="/contact/" style="display:inline-flex;align-items:center;gap:12px;background:#FFFFFF;color:#0B1654;padding:7px 7px 7px 24px;border-radius:999px;font-size:15px;font-weight:500">Get my free quote<span style="width:38px;height:38px;border-radius:19px;background:#0B1654;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a>
 <a href="https://wa.me/254737949493" style="display:inline-flex;align-items:center;border:1.5px solid #FFFFFF;color:#FFFFFF;padding:0 24px;height:52px;box-sizing:border-box;border-radius:999px;font-size:15px;font-weight:500;gap:10px;background:#FFFFFF;color:#0B1654"><img src="/assets/img/whatsapp-icon.webp" alt style="width:22px;height:22px" decoding="async" loading="lazy" width="256" height="256">Chat on WhatsApp</a>
@@ -254,7 +255,7 @@ img{max-width:100%;height:auto}
 <div style="display:flex;flex-direction:column;gap:12px;font-size:15px"><span style="font-size:13px;color:#9AA3D1;margin-bottom:4px">Shop</span><a href="/shop/" style="color:#FFFFFF">Apparel and uniforms</a><a href="/shop/" style="color:#FFFFFF">Bags and merchandise</a><a href="/shop/" style="color:#FFFFFF">Stationery</a><button type="button" data-scroll="catalog" style="color:#FFFFFF">2026 catalog</button></div>
 <div style="display:flex;flex-direction:column;gap:12px;font-size:15px"><span style="font-size:13px;color:#9AA3D1;margin-bottom:4px">Get in touch</span><a href="tel:+254737949493" style="color:#FFFFFF">+254 737 949 493</a><a href="mailto:sales@brandables.africa" style="color:#FFFFFF">sales@brandables.africa</a><span style="line-height:1.5;color:#C6CBE6">54 Nanyuki Road, Industrial Area<br>Opposite Kenya Pipeline HQ, Nairobi</span></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:56px;font-size:13px;color:#9AA3D1"><span>© 2026 Brandables International Ltd</span><div style="display:flex;flex-wrap:wrap;gap:6px 20px"><a href="/privacy-policy/" style="color:#C6CBE6">Privacy policy</a><a href="/terms/" style="color:#C6CBE6">Terms of service</a><a href="/cookie-policy/" style="color:#C6CBE6">Cookie policy</a><a href="/cookie-policy/" style="color:#C6CBE6">Cookie settings</a><a href="/sitemap/" style="color:#C6CBE6">Sitemap</a><a href="/ai-info/" style="color:#C6CBE6">At a glance</a></div><button type="button" data-scroll="top" style="color:#FFFFFF">Back to top ↑</button></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:56px;font-size:13px;color:#9AA3D1"><span>© 2026 Brandables International Ltd</span><div style="display:flex;flex-wrap:wrap;gap:6px 20px"><a href="/privacy-policy/" style="color:#C6CBE6;display:inline-block;padding:10px 0">Privacy policy</a><a href="/terms/" style="color:#C6CBE6;display:inline-block;padding:10px 0">Terms of service</a><a href="/cookie-policy/" style="color:#C6CBE6;display:inline-block;padding:10px 0">Cookie policy</a><a href="/cookie-policy/" style="color:#C6CBE6;display:inline-block;padding:10px 0">Cookie settings</a></div><button type="button" data-scroll="top" style="color:#FFFFFF">Back to top ↑</button></div>
 </div>
 <div aria-hidden="true" style="font-size:clamp(80px,19vw,290px);line-height:.78;letter-spacing:-.06em;font-weight:600;color:#14205F;text-align:center;margin-top:28px;white-space:nowrap;user-select:none">brandables</div>
 </footer>
