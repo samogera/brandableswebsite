@@ -31,6 +31,17 @@ window.__DC_PAGE={tpl:["\n",["div",{"id":"top","style":"font-family:'Outfit',sys
       ['bottle', 'Water bottles', 'Merchandise', 'branded-water-bottle.webp', [L, S]],
       ['waistbag', 'Waist bags', 'Bags', 'branded-waist-bag.webp', [E, S, D]],
       ['boxfile', 'Box files', 'Stationery', 'branded-box-file.webp', [S]],
+      ['scarf', 'Scarves', 'Apparel', 'branded-scarf.webp', [E]],
+      ['shorts', 'Shorts', 'Apparel', 'branded-shorts.webp', [E, S, D]],
+      ['socks', 'Socks', 'Apparel', 'branded-socks.webp', [E, D]],
+      ['shoes', 'Shoes', 'Apparel', 'branded-shoes.webp', [E, D]],
+      ['laptopbag', 'Laptop bags', 'Bags', 'branded-laptop-bag.webp', [E, S, D]],
+      ['clipboard', 'Clipboards', 'Stationery', 'branded-clipboard.webp', [S, L]],
+      ['keychain', 'Keychains', 'Merchandise', 'branded-keychain.webp', [L]],
+      ['curtain', 'Curtains', 'Merchandise', 'branded-curtains.webp', [S, D]],
+      ['watch', 'Watches', 'Electronics', 'branded-watch.webp', [L]],
+      ['controllers', 'Gaming controllers', 'Electronics', 'branded-gaming-controllers.webp', [D, L]],
+      ['pccase', 'PC cases', 'Electronics', 'branded-pc-case.webp', [L, S]],
       ['speaker', 'Speakers', 'Electronics', 'branded-bluetooth-speaker.webp', [L, S]],
       ['phone', 'Phone cases', 'Electronics', 'branded-phone-cases.webp', [L, D]]
     ];
