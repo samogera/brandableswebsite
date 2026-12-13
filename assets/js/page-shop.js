@@ -42,6 +42,13 @@ window.__DC_PAGE={tpl:["\n",["div",{"id":"top","style":"font-family:'Outfit',sys
       ['watch', 'Watches', 'Electronics', 'branded-watch.webp', [L]],
       ['controllers', 'Gaming controllers', 'Electronics', 'branded-gaming-controllers.webp', [D, L]],
       ['pccase', 'PC cases', 'Electronics', 'branded-pc-case.webp', [L, S]],
+      ['jacket', 'Jackets', 'Apparel', 'branded-jacket.webp', [E, S, D]],
+      ['slippers', 'Slippers', 'Apparel', 'branded-slippers.webp', [E, D]],
+      ['pencil', 'Pencils', 'Stationery', 'branded-pencil.webp', [S, L]],
+      ['mug', 'Coffee mugs', 'Merchandise', 'branded-coffee-mug.webp', [S, L]],
+      ['sunglasses', 'Sunglasses', 'Merchandise', 'branded-sunglasses.webp', [S, L]],
+      ['earbudcase', 'Earbud cases', 'Electronics', 'branded-earbud-case.webp', [D, L]],
+      ['tabletcase', 'Tablet cases', 'Electronics', 'branded-tablet-case.webp', [D, L]],
       ['speaker', 'Speakers', 'Electronics', 'branded-bluetooth-speaker.webp', [L, S]],
       ['phone', 'Phone cases', 'Electronics', 'branded-phone-cases.webp', [L, D]]
     ];
