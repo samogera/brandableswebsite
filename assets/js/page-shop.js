@@ -49,6 +49,9 @@ window.__DC_PAGE={tpl:["\n",["div",{"id":"top","style":"font-family:'Outfit',sys
       ['sunglasses', 'Sunglasses', 'Merchandise', 'branded-sunglasses.webp', [S, L]],
       ['earbudcase', 'Earbud cases', 'Electronics', 'branded-earbud-case.webp', [D, L]],
       ['tabletcase', 'Tablet cases', 'Electronics', 'branded-tablet-case.webp', [D, L]],
+      ['bandana', 'Bandanas', 'Apparel', 'branded-bandana.webp', [S, D]],
+      ['suitcase', 'Suitcases', 'Bags', 'branded-suitcase.webp', [S, D, L]],
+      ['wallet', 'Wallets', 'Merchandise', 'branded-wallets.webp', [L, E]],
       ['speaker', 'Speakers', 'Electronics', 'branded-bluetooth-speaker.webp', [L, S]],
       ['phone', 'Phone cases', 'Electronics', 'branded-phone-cases.webp', [L, D]]
     ];
