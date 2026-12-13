@@ -95,7 +95,7 @@ window.__DC_PAGE={tpl:["\n",["div",{"id":"top","style":"font-family:'Outfit',sys
       line2a: qq ? 'for ' : 'in ', line2b: qq ? '“' + st.q.trim() + '”' : (st.cat === 'All' ? 'every category' : st.cat.toLowerCase()),
       q: st.q, setQ: (e) => this.setState({ q: e.target.value }), noSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); },
       tabs, opts, panelTitle, showOpts: st.open !== 'list', showList: st.open === 'list',
-      items, itemsHead: items.slice(0, -1), itemsTail: items.slice(-1), showHelp: list.length > 0, helpStyle: '--span:' + [3, 2, 1][list.length % 3], helpClass: list.length % 3 === 2 ? 'pnf one' : 'pnf',
+      items, itemsHead: items.slice(0, -1), itemsTail: items.slice(-1), showHelp: list.length > 0, helpStyle: '--span:2', helpClass: list.length % 3 === 1 ? 'pnf' : 'pnf solo',
       toHelp: () => { try { const el = document.getElementById('help'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} },
       empty: list.length === 0, count, hasItems: count > 0, noItems: count === 0,
       listItems: chosen.map((x) => { const k = x[0], q = added[k], num = parseInt(q, 10) || 0; return { name: x[1], methods: x[4].join(' · '), hasImg: !!x[3], img: x[3] ? '/assets/img/' + x[3] : '', removeLabel: 'Remove ' + x[1], remove: toggle(k), qty: String(q), qtyLabel: 'Quantity of ' + x[1], decLabel: 'Fewer ' + x[1], incLabel: 'More ' + x[1],
