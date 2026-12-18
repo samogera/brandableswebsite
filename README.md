@@ -50,7 +50,6 @@ The website for Brandables International, a branding workshop in Nairobi that ma
 | `/` | Home: what Brandables does, clients, branding methods, process and testimonials |
 | `/services/` | Every service in detail |
 | `/shop/` | 50 products with category filter, search and a quote list (`/shop/?c=Bags` opens a category) |
-| `/customise/` | Try your logo on any product: drag, resize, rotate, download or send the mockup on WhatsApp (`/customise/?item=cap` opens a product) |
 | `/about/` | Story, process and values |
 | `/contact/` | Tap-to-answer quote form, FAQ and map |
 | `/privacy-policy/`, `/terms/`, `/cookie-policy/` | Legal pages written for Kenyan law |

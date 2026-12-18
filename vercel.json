@@ -131,6 +131,16 @@
       "permanent": true
     },
     {
+      "source": "/customise",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/customise/",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
       "source": "/privacy-policy-2",
       "destination": "/privacy-policy/",
       "permanent": true

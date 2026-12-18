@@ -13,6 +13,7 @@ _OLD = {
     '/our-services': '/services/',
     '/shop': None, '/cart': '/shop/', '/checkout': '/shop/', '/my-account': '/shop/', '/recent-products': '/shop/',
     '/home-5': '/', '/blog': '/',
+    '/customise': '/shop/',  # Customise page removed 2026-12-18; send any old links to the shop
     '/privacy-policy-2': '/privacy-policy/', '/refund_returns-2': '/terms/',
     '/product-category/apparels': '/shop/?c=Apparel',
     '/product-category/electronics': '/shop/?c=Electronics',
@@ -153,7 +154,7 @@ def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cooki
           'Key facts about Brandables International: services, products, branding methods, location in Nairobi, contacts and answers to common questions.', ai_body, ctx))
 
     # ---------- HTML sitemap ----------
-    main_links = [('/', 'Home'), ('/services/', 'Services'), ('/shop/', 'Shop'), ('/customise/', 'Customise with your logo'), ('/about/', 'About us'), ('/contact/', 'Contact and free quote')]
+    main_links = [('/', 'Home'), ('/services/', 'Services'), ('/shop/', 'Shop'), ('/about/', 'About us'), ('/contact/', 'Contact and free quote')]
     legal = [('/privacy-policy/', 'Privacy policy'), ('/terms/', 'Terms of service'), ('/cookie-policy/', 'Cookie policy and settings')]
     res = [('/ai-info/', 'Brandables at a glance'), ('/sitemap.xml', 'XML sitemap'), ('/llms.txt', 'llms.txt summary')]
     li = lambda L: ''.join(f'<li><a href="{u}">{e(t)}</a></li>' for u, t in L)
@@ -171,7 +172,7 @@ def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cooki
           'All pages on the Brandables International website: services, shop, about, contact, legal pages and resources.', sm_body, ctx))
 
     # ---------- sitemap.xml ----------
-    urls = [('/', '1.0', 'weekly'), ('/services/', '0.9', 'monthly'), ('/shop/', '0.9', 'weekly'), ('/customise/', '0.8', 'monthly'), ('/contact/', '0.9', 'monthly'),
+    urls = [('/', '1.0', 'weekly'), ('/services/', '0.9', 'monthly'), ('/shop/', '0.9', 'weekly'), ('/contact/', '0.9', 'monthly'),
             ('/about/', '0.8', 'monthly'), ('/ai-info/', '0.6', 'monthly'), ('/sitemap/', '0.3', 'monthly'),
             ('/privacy-policy/', '0.3', 'yearly'), ('/terms/', '0.3', 'yearly'), ('/cookie-policy/', '0.3', 'yearly')]
     img_for = {'/': [u for u, _, _ in imgs.values() if 'branded-' in u][:6],
@@ -196,7 +197,7 @@ def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cooki
     write(OUT, 'robots.txt', robots)
 
     # ---------- llms.txt and llms-full.txt ----------
-    pages_md = [('Home', '/', META['Main'][1]), ('Services', '/services/', META['Services'][1]), ('Shop', '/shop/', META['Shop'][1]), ('Customise', '/customise/', META['Customise'][1]),
+    pages_md = [('Home', '/', META['Main'][1]), ('Services', '/services/', META['Services'][1]), ('Shop', '/shop/', META['Shop'][1]),
                 ('About us', '/about/', META['About'][1]), ('Contact and free quote', '/contact/', META['Contact'][1]),
                 ('Brandables at a glance', '/ai-info/', 'Fact sheet with services, products, contacts and FAQs.')]
     llms = f'''# Brandables International

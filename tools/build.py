@@ -21,7 +21,6 @@ TODAY = datetime.date(2026, 12, 12).isoformat()
 PAGES = {  # design file -> (route path, output file)
     'Main': ('/', 'index.html'),
     'Shop': ('/shop/', 'shop/index.html'),
-    'Customise': ('/customise/', 'customise/index.html'),
     'Services': ('/services/', 'services/index.html'),
     'About': ('/about/', 'about/index.html'),
     'Contact': ('/contact/', 'contact/index.html'),
@@ -131,8 +130,6 @@ META = {
              'Branded uniforms, corporate gifts and merchandise made in our own Nairobi workshop. Embroidery, screen printing, DTF and laser engraving. Get a free quote.'),
     'Shop': ('Shop Branded Uniforms, Bags and Gifts | Brandables',
              'Browse uniforms, caps, hoodies, bags, stationery and gifts we can brand with your logo. Add items to a quote list and get pricing from our Nairobi team.'),
-    'Customise': ('Try Your Logo on Uniforms and Merchandise | Brandables',
-                  'Upload your logo and see it on polos, hoodies, caps, bags, mugs and more. Move it into place, then send the mockup to our Nairobi team for a quote.'),
     'Services': ('Embroidery, Printing and Engraving in Nairobi | Brandables',
                  'Corporate apparel, executive gifts, vehicle and large-format branding, DTF printing, promotional merchandise and an eco-friendly range, all made in Nairobi.'),
     'About': ('About Brandables International | Nairobi Branding Workshop',
@@ -147,7 +144,7 @@ META = {
                 'Which cookies brandables.africa uses, why, and how to change your cookie settings at any time.'),
     'NotFound': ('Page not found | Brandables International', 'This page does not exist. Head back to the Brandables homepage or contact our team.'),
 }
-CRUMB = {'Shop': 'Shop', 'Customise': 'Customise', 'Services': 'Services', 'About': 'About us', 'Contact': 'Contact', 'Privacy': 'Privacy policy',
+CRUMB = {'Shop': 'Shop', 'Services': 'Services', 'About': 'About us', 'Contact': 'Contact', 'Privacy': 'Privacy policy',
          'Terms': 'Terms of service', 'Cookies': 'Cookie policy'}
 
 
