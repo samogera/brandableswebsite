@@ -2,6 +2,12 @@
 
 All notable changes to the Brandables International website.
 
+## 2026-12-18
+
+### Added
+- Customise page (`/customise/`): pick a product, upload a logo, drag, resize and rotate it, remove a white background, then download the mockup or send it on WhatsApp. "Try your logo" button on the shop and a Customise link in every menu.
+- "Prefer email? Request a quote" on the Customise page opens the contact form with the product filled in.
+
 ## 2026-12-13
 
 ### Added
