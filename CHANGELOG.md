@@ -4,7 +4,11 @@ All notable changes to the Brandables International website.
 
 ## 2026-12-19
 
+### Changed
+- Replaced the two third-party drawings (404 page and shop help card) with the mascot.
+
 ### Added
+- Brandables mascot, an original character based on the red circle in the logo. It is crying on the 404 page and pointing the way on the shop's help card. Source drawings in `source/brand/mascot/`.
 - Facebook, Instagram and X profiles: footer icons on every page, `sameAs` in structured data, and listed in llms.txt and /ai-info/.
 
 ## 2026-12-18
