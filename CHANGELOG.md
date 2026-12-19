@@ -4,6 +4,9 @@ All notable changes to the Brandables International website.
 
 ## 2026-12-18
 
+### Fixed
+- Returning visitors could see outdated parts of a page for up to a week, because browsers kept old copies of scripts and images. Every script and image link now carries a content hash, so changes show up straight away.
+
 ### Removed
 - Customise page taken down while 3D product models are sourced. It is preserved in git history (commit db0c2da). `/customise/` redirects to the shop.
 

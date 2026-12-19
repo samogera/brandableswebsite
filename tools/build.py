@@ -322,6 +322,7 @@ window.addEventListener('DOMContentLoaded',function(){{if(window.DC&&window.__DC
         print('wrote', outf, len(doc))
     import seo_files
     seo_files.write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cookie, imgs, head, jsonld, img_attrs, SCROLL_JS)
+    version_assets()
 
 
 def build_extra_ld(name, extras):
@@ -338,6 +339,45 @@ def build_extra_ld(name, extras):
             {'@type': 'Offer', 'itemOffered': {'@type': 'Product', 'name': p['name'], 'category': p['cat'],
              **({'image': SITE + p['img']} if p.get('img') else {})}, 'seller': {'@id': SITE + '/#organization'}} for p in extras['products']]})
     return out
+
+
+def version_assets():
+    """Stamp every script and image link with a short hash of the file's contents.
+
+    /assets/ files are cached by browsers for a week. Without a version, a
+    changed script (for example a page's template) would keep serving the old
+    copy to returning visitors. Unchanged files keep the same hash and stay
+    cached; changed files get a new URL and are fetched fresh.
+    """
+    ver = {}
+    for sub in ('js', 'img'):
+        d = f'{OUT}/assets/{sub}'
+        for fn in os.listdir(d):
+            ver[(sub, fn)] = hashlib.sha1(open(f'{d}/{fn}', 'rb').read()).hexdigest()[:8]
+
+    def stamp_path(m):
+        sub, fn = m.group(2), m.group(3)
+        v = ver.get((sub, fn))
+        return f'{m.group(1)}?v={v}' if v else m.group(1)
+
+    def stamp_name(m):
+        v = ver.get(('img', m.group(2)))
+        return f'{m.group(1)}{m.group(2)}?v={v}{m.group(1)}' if v else m.group(0)
+
+    path_re = re.compile(r'(/assets/(js|img)/([A-Za-z0-9._-]+))(?![?A-Za-z0-9._-])')
+    name_re = re.compile(r"(['\"])([A-Za-z0-9_-]+\.(?:webp|png|jpg|jpeg|svg))\1")
+    targets = []
+    for base, _, files in os.walk(OUT):
+        for f in files:
+            if f.endswith('.html') or (f.endswith('.js') and base.endswith(os.path.join('assets', 'js'))):
+                targets.append(os.path.join(base, f))
+    for t in targets:
+        txt = open(t, encoding='utf-8').read()
+        new = path_re.sub(stamp_path, txt)
+        if t.endswith('.js'):
+            new = name_re.sub(stamp_name, new)
+        if new != txt:
+            open(t, 'w', encoding='utf-8').write(new)
 
 
 if __name__ == '__main__':
