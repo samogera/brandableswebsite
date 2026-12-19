@@ -1,0 +1,57 @@
+# Disavow file for brandables.africa (Google Search Console)
+# Prepared 2026-12-19 from a backlink scan. Every domain below links to the
+# homepage with paid-link spam anchors ("Buy Backlinks", "PBN Network",
+# "Tiered Link Building") or from URL-shortener and screenshot spam pages.
+# Upload at: https://search.google.com/search-console/disavow-links
+domain:merrigoldfinance.com
+domain:filmizleten.com
+domain:clifflisting.com
+domain:seonix.agency
+domain:kernelpanicpodcast.com
+domain:urls-shortener.eu
+domain:screenshots.wiki
+domain:euromediamagazine.com
+domain:topentreno.com
+domain:8pw.ru
+domain:lawyersrules.com
+domain:wioutlet.com
+domain:teaserspublichouse.com
+domain:dailywritemagazine.com
+domain:autowellcar.com
+domain:jake.eu
+domain:colonrejuvenatorsite.com
+domain:theminee.com
+domain:lorentius.com
+domain:bye.fyi
+domain:websquemolan.com
+domain:drjack.world
+domain:dbike-us.com
+domain:techbumppy.com
+domain:thcradar.com
+domain:shanzytechs.site
+domain:bureatag.com
+domain:sahammurah.com
+domain:onlyhealthydeals.com
+domain:bestnz-poker-casinoslot.com
+domain:archive-hu.com
+domain:bestwebs123.site
+domain:dupurgeniefr.com
+domain:thedocmag.com
+domain:cvillico.com
+domain:onvaxs.com
+domain:five.co.in
+domain:fashionclothingnews.com
+domain:quero.party
+domain:fittyfoody.com
+domain:quotesblom.com
+domain:uncledspizza.com
+domain:theforbestimes.com
+domain:betwinnermirror.com
+domain:betulcrime.com
+domain:homesforsaleoldgreenwichct.com
+domain:bazerdaily.com
+domain:ggmap.us.com
+domain:ready.pro
+domain:anchorurl.cloud
+domain:shortenurls.eu
+domain:buzzshrink.website
