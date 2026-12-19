@@ -123,6 +123,9 @@ ORG = {
     'street': '54 Nanyuki Road, Industrial Area (opposite Kenya Pipeline HQ)', 'city': 'Nairobi', 'country': 'KE',
     'lat': -1.306315, 'lng': 36.873143,
     'map': 'https://www.google.com/maps?cid=186753370257870975',
+    'social': [('Facebook', 'https://www.facebook.com/boblandempire/'),
+               ('Instagram', 'https://www.instagram.com/brandablesinternational/'),
+               ('X', 'https://x.com/wearebranding')],
 }
 
 META = {
@@ -158,7 +161,7 @@ def org_node():
         'telephone': ORG['phone'], 'email': ORG['email'],
         'address': {'@type': 'PostalAddress', 'streetAddress': ORG['street'], 'addressLocality': ORG['city'], 'addressCountry': ORG['country']},
         'geo': {'@type': 'GeoCoordinates', 'latitude': ORG['lat'], 'longitude': ORG['lng']},
-        'hasMap': ORG['map'], 'areaServed': [{'@type': 'Country', 'name': 'Kenya'}, {'@type': 'Place', 'name': 'Africa'}],
+        'hasMap': ORG['map'], 'sameAs': [u for _, u in ORG['social']], 'areaServed': [{'@type': 'Country', 'name': 'Kenya'}, {'@type': 'Place', 'name': 'Africa'}],
         'knowsAbout': ['Embroidery', 'Screen printing', 'DTF printing', 'Laser engraving', 'Corporate uniforms', 'Promotional merchandise', 'Corporate gifts', 'Vehicle branding'],
         'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Branding methods', 'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': m}} for m in ['Embroidery', 'Screen printing', 'DTF printing', 'Laser engraving', 'Vehicle branding', 'Large format printing']]},
         'contactPoint': {'@type': 'ContactPoint', 'telephone': ORG['phone'], 'email': ORG['email'], 'contactType': 'sales', 'areaServed': 'KE', 'availableLanguage': ['English', 'Swahili']},

@@ -2,6 +2,11 @@
 
 All notable changes to the Brandables International website.
 
+## 2026-12-19
+
+### Added
+- Facebook, Instagram and X profiles: footer icons on every page, `sameAs` in structured data, and listed in llms.txt and /ai-info/.
+
 ## 2026-12-18
 
 ### Fixed

@@ -18,7 +18,12 @@
       "latitude": -1.306315,
       "longitude": 36.873143
     },
-    "hasMap": "https://www.google.com/maps?cid=186753370257870975"
+    "hasMap": "https://www.google.com/maps?cid=186753370257870975",
+    "sameAs": [
+      "https://www.facebook.com/boblandempire/",
+      "https://www.instagram.com/brandablesinternational/",
+      "https://x.com/wearebranding"
+    ]
   },
   "services": [
     {

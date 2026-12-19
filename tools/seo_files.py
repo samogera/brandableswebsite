@@ -109,6 +109,8 @@ EXTRA_CSS = '''
 
 
 def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cookie, imgs, head, jsonld, img_attrs, SCROLL_JS):
+    social_html = ', '.join(f'<a href="{u}" rel="me noopener">{n}</a>' for n, u in ORG['social'])
+    social_md = ', '.join(f'{n}: {u}' for n, u in ORG['social'])
     og_image(OUT)
     faqs, services, products = extras['faqs'], extras['services'], extras['products']
     clients = sorted(set(re.findall(r'<img[^>]*src="/assets/img/client-[^"]+"[^>]*alt="([^"]+)"', rendered['Main']) +
@@ -138,6 +140,7 @@ def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cooki
 <dt>Areas served</dt><dd>Kenya, with clients across Africa</dd>
 <dt>Phone and WhatsApp</dt><dd><a href="tel:{ORG['phone']}">{ORG['phone_display']}</a></dd>
 <dt>Email</dt><dd><a href="mailto:{ORG['email']}">{ORG['email']}</a></dd>
+<dt>Social media</dt><dd>{social_html}</dd>
 <dt>Minimum order</dt><dd>No minimum order. Timelines depend on the products, order size and work involved.</dd>
 <dt>Delivery</dt><dd>Yes, we deliver.</dd>
 <dt>Workshop visits</dt><dd>Call first, then book a visit.</dd>
@@ -207,6 +210,7 @@ def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cooki
 - Phone and WhatsApp: {ORG['phone_display']}
 - Email: {ORG['email']}
 - Map: {ORG['map']}
+- Social: {social_md}
 
 ## Pages
 
@@ -230,7 +234,7 @@ def write_all(OUT, SITE, TODAY, ORG, META, PAGES, extras, rendered, pages, cooki
         'primaryEntity': {'@id': SITE + '/#organization', '@type': 'LocalBusiness', 'name': ORG['name'], 'alternateName': 'Brandables',
                           'url': SITE + '/', 'telephone': ORG['phone'], 'email': ORG['email'],
                           'address': {'streetAddress': ORG['street'], 'addressLocality': ORG['city'], 'addressCountry': 'KE'},
-                          'geo': {'latitude': ORG['lat'], 'longitude': ORG['lng']}, 'hasMap': ORG['map']},
+                          'geo': {'latitude': ORG['lat'], 'longitude': ORG['lng']}, 'hasMap': ORG['map'], 'sameAs': [u for _, u in ORG['social']]},
         'services': [{'@type': 'Service', 'name': s['title'], 'description': s['body'], 'keywords': s.get('tags', []), 'url': SITE + '/services/'} for s in services],
         'productCategories': [{'name': c, 'products': n, 'url': SITE + '/shop/'} for c, n in cats.items()],
         'brandingMethods': ['Embroidery', 'Screen printing', 'DTF printing', 'Laser engraving', 'Vinyl wraps and large format'],
