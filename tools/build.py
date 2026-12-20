@@ -353,7 +353,8 @@ def version_assets():
     cached; changed files get a new URL and are fetched fresh.
     """
     ver = {}
-    for sub in ('js', 'img'):
+
+    def hash_dir(sub):
         d = f'{OUT}/assets/{sub}'
         for fn in os.listdir(d):
             ver[(sub, fn)] = hashlib.sha1(open(f'{d}/{fn}', 'rb').read()).hexdigest()[:8]
@@ -369,19 +370,30 @@ def version_assets():
 
     path_re = re.compile(r'(/assets/(js|img)/([A-Za-z0-9._-]+))(?![?A-Za-z0-9._-])')
     name_re = re.compile(r"(['\"])([A-Za-z0-9_-]+\.(?:webp|png|jpg|jpeg|svg))\1")
-    targets = []
+    js_files, html_files = [], []
     for base, _, files in os.walk(OUT):
         for f in files:
-            if f.endswith('.html') or (f.endswith('.js') and base.endswith(os.path.join('assets', 'js'))):
-                targets.append(os.path.join(base, f))
-    for t in targets:
+            if f.endswith('.html'):
+                html_files.append(os.path.join(base, f))
+            elif f.endswith('.js') and base.endswith(os.path.join('assets', 'js')):
+                js_files.append(os.path.join(base, f))
+
+    def stamp(t, names):
         txt = open(t, encoding='utf-8').read()
         new = path_re.sub(stamp_path, txt)
-        if t.endswith('.js'):
+        if names:
             new = name_re.sub(stamp_name, new)
         if new != txt:
             open(t, 'w', encoding='utf-8').write(new)
 
+    # Images first, then scripts (which name images), so a script's version
+    # changes whenever an image it shows changes. Then the pages.
+    hash_dir('img')
+    for t in js_files:
+        stamp(t, True)
+    hash_dir('js')
+    for t in html_files:
+        stamp(t, False)
 
 if __name__ == '__main__':
     import sys

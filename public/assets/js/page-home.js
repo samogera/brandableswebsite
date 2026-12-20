@@ -9,7 +9,7 @@ window.__DC_PAGE={tpl:["\n",["div",{"id":"top","style":"color:#0B1654;background
   renderVals() {
     const M = [
       { name: 'Embroidery', img: '/assets/img/branded-cap.webp?v=a7357cb8', alt: 'Embroidered cap', desc: 'Textured and premium. Built to last on polos, caps, jackets and uniforms.' },
-      { name: 'Screen printing', img: '/assets/img/branded-grocery-bag.webp?v=af55232c', alt: 'Screen printed bags', desc: 'Bold, solid colour for large runs of bags, T-shirts and event wear.' },
+      { name: 'Screen printing', img: '/assets/img/branded-grocery-bag.webp?v=d233fc58', alt: 'Screen printed bags', desc: 'Bold, solid colour for large runs of bags, T-shirts and event wear.' },
       { name: 'DTF printing', img: '/assets/img/branded-hoodie.webp?v=e96fbb2d', alt: 'Hoodie with full-colour print', desc: 'Full-colour, detailed designs on almost any fabric, with no minimum run.' },
       { name: 'Laser engraving', img: '/assets/img/branded-desktop-pen.webp?v=d667e667', alt: 'Branded desk pens', desc: 'Precise, permanent marks on pens, drinkware, diaries and executive gifts.' }
     ];
