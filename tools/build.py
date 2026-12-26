@@ -304,7 +304,7 @@ def main():
         html_body = img_attrs(rendered[name], imgs)
         pre = []
         if name == 'Main':
-            pre = [imgs['0eeaa5d44961ffe81645c6514abd56d3'][0]]
+            pre = [imgs['b25277795421553fd9323e7dfc0f6114'][0]]  # the photo in the headline
         page_js = 'window.__DC_PAGE={tpl:%s,Comp:(function(DCLogic){%s\nreturn Component;})(DC.DCLogic)};' % (json.dumps(p['tree'], separators=(',', ':')), p['logic'])
         slug = 'home' if name == 'Main' else name.lower()
         open(f'{OUT}/assets/js/page-{slug}.js', 'w').write(page_js)
