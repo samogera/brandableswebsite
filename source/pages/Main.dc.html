@@ -51,7 +51,7 @@ button{cursor:pointer}
 </header>
 
 <section class="wrap" style="min-height:calc(100vh - 84px);min-height:calc(100svh - 84px);box-sizing:border-box;display:flex;flex-direction:column;align-items:center;padding-top:40px;padding-bottom:28px;text-align:center">
-<h1 class="h1" style="margin:auto auto 0;max-width:1040px;font-size:78px;line-height:1.12;letter-spacing:-.035em;font-weight:500">Uniforms <span style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/_blob/0eeaa5d44961ffe81645c6514abd56d3" alt="Branded chef uniform" style="width:100%;height:100%;object-fit:contain;display:block"></span> and merch <span style="color:#858AA6">that make your</span> <span style="position:relative;display:inline-block;color:#E0141F;margin:0 .22em 0 .18em">brand<svg aria-hidden="true" viewBox="0 0 260 120" preserveAspectRatio="none" style="position:absolute;left:-14%;top:-16%;width:128%;height:132%;overflow:visible"><path d="M40 70 C 30 30, 120 8, 190 18 C 250 28, 262 72, 220 96 C 170 122, 60 118, 26 88 C 8 70, 30 40, 70 30" fill="none" stroke="#E0141F" stroke-width="4" stroke-linecap="round"></path></svg></span> <span style="white-space:nowrap">impossible to miss. <span style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/_blob/cec31e7fd6a04c1f683d0413bc52ba00" alt="Embroidered cap" style="width:100%;height:100%;object-fit:contain;display:block"></span></span></h1>
+<h1 class="h1" style="margin:auto auto 0;max-width:1040px;font-size:78px;line-height:1.12;letter-spacing:-.035em;font-weight:500">Uniforms <span aria-hidden="true" style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/_blob/49242acb1d1bf195b3f554e489bc851c" alt="Branded corporate suit" style="width:100%;height:100%;object-fit:contain;display:block"></span> and merch <span style="color:#858AA6">that make your</span> <span style="position:relative;display:inline-block;color:#E0141F;margin:0 .22em 0 .18em">brand<svg aria-hidden="true" viewBox="0 0 260 120" preserveAspectRatio="none" style="position:absolute;left:-14%;top:-16%;width:128%;height:132%;overflow:visible"><path d="M40 70 C 30 30, 120 8, 190 18 C 250 28, 262 72, 220 96 C 170 122, 60 118, 26 88 C 8 70, 30 40, 70 30" fill="none" stroke="#E0141F" stroke-width="4" stroke-linecap="round"></path></svg></span> <span style="white-space:nowrap">impossible to miss. <span aria-hidden="true" style="display:inline-block;width:150px;height:72px;border-radius:999px;overflow:hidden;vertical-align:middle;margin:0 6px;position:relative;top:-6px;background:#FFFFFF"><img src="/_blob/cec31e7fd6a04c1f683d0413bc52ba00" alt="Embroidered cap" style="width:100%;height:100%;object-fit:contain;display:block"></span></span></h1>
 <p style="margin:28px auto 0;max-width:560px;font-size:18px;line-height:1.6;color:#4A4E66">From a handful of polos to a full uniform programme, we design, embroider, print and deliver from our own Nairobi workshop. Right first time, on time, at factory prices.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px">
 <a id="heroCta" href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:14px;background:#E0141F;color:#FFFFFF;padding:8px 8px 8px 30px;border-radius:999px;font-size:17px;font-weight:500;box-shadow:0 14px 34px rgba(224,20,31,.28)">Get a free quote<span style="width:44px;height:44px;border-radius:22px;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E0141F" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
@@ -151,24 +151,6 @@ button{cursor:pointer}
 </div>
 </section>
 
-<section class="wrap" style="padding-bottom:112px;text-align:center;overflow-x:clip">
-<h2 class="h2" style="margin:0 0 56px;font-size:46px;line-height:1.08;letter-spacing:-.03em;font-weight:500">What our clients say</h2>
-<div class="deck">
-<sc-for list="{{cards}}" as="c" hint-placeholder-count="3">
-<figure class="tcard pad" aria-hidden="{{c.hidden}}" style="{{c.style}}">
-<blockquote style="margin:0;font-size:28px;line-height:1.4;letter-spacing:-.015em;font-weight:500">“{{c.text}}”</blockquote>
-<figcaption><span style="display:block;margin-top:28px;font-size:16px;font-weight:500">{{c.role}}</span><span style="display:block;margin-top:4px;font-size:14px;color:#4A4E66">{{c.org}}</span></figcaption>
-</figure>
-</sc-for>
-</div>
-<div class="tdots" aria-hidden="true"><sc-for list="{{dots}}" as="d" hint-placeholder-count="3"><span style="{{d.style}}"></span></sc-for></div>
-<div style="display:flex;justify-content:center;gap:10px;margin-top:28px">
-<button type="button" onClick="{{prev}}" aria-label="Previous testimonial" style="cursor:pointer;width:48px;height:48px;border-radius:24px;border:0;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B1654" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
-<button type="button" onClick="{{next}}" aria-label="Next testimonial" style="cursor:pointer;width:48px;height:48px;border-radius:24px;border:0;background:#E0141F;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
-</div>
-</section>
-
-
 <footer style="background:linear-gradient(#F3F3F5 0 140px,#0B1654 140px);color:#FFFFFF;overflow:hidden">
 <div class="wrap" style="padding-top:24px"><div class="fcard" style="background:#E0141F;border-radius:28px;box-shadow:0 24px 60px rgba(224,20,31,.25)">
 <div style="max-width:620px"><h2 style="margin:0;font-size:46px;line-height:1.06;letter-spacing:-.03em;font-weight:500;color:#FFFFFF">Have a launch, event or new team coming up?</h2>
@@ -200,7 +182,7 @@ button{cursor:pointer}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5400}}'>
 class Component extends DCLogic {
-  constructor(p) { super(p); this.state = { menuOpen: false, q: 0, mi: 0, last: 0, dir: '', tick: 0, navCta: false }; }
+  constructor(p) { super(p); this.state = { menuOpen: false, mi: 0, navCta: false }; }
   componentDidMount() {
     this.onScroll = () => { let show = false; try { const el = document.getElementById('heroCta'); show = el ? el.getBoundingClientRect().bottom < 90 : true; } catch (e) {} if (show !== this.state.navCta) this.setState({ navCta: show }); };
     try { window.addEventListener('scroll', this.onScroll, { passive: true }); } catch (e) {}
@@ -214,29 +196,12 @@ class Component extends DCLogic {
       { name: 'DTF printing', img: '/_blob/47744706fe1cb9b641f4af4043849c79', alt: 'Hoodie with full-colour print', desc: 'Full-colour, detailed designs on almost any fabric, with no minimum run.' },
       { name: 'Laser engraving', img: '/_blob/6b59e35c2c2e43870ef48a25bf0f9898', alt: 'Branded desk pens', desc: 'Precise, permanent marks on pens, drinkware, diaries and executive gifts.' }
     ];
-    const quotes = [
-      { text: 'Brandables delivered on time and with exceptional quality. Every detail exceeded expectations.', role: 'Operations Manager', org: 'Leading bank' },
-      { text: 'The eco-friendly gifts made our conference unforgettable. Attendees loved the quality and thoughtfulness.', role: 'Programs Director', org: 'International NGO' },
-      { text: 'From uniforms to premium giveaways, Brandables is our go-to partner for all branded merchandise.', role: 'HR Manager', org: 'Manufacturing firm' }
-    ];
-    const n = quotes.length;
     return {
       methods: M.map((x, i) => ({ name: x.name, on: this.state.mi === i, style: this.state.mi === i ? 'background:#0B1654;color:#FFFFFF' : 'background:#F3F3F5;color:#0B1654', pick: () => this.setState({ mi: i }) })),
       method: M[this.state.mi],
       navCta: this.state.navCta ? 'opacity:1;transform:none;visibility:visible' : 'opacity:0;transform:translateY(-8px);visibility:hidden;pointer-events:none',
       menuOpen: this.state.menuOpen,
       toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
-      cards: quotes.map((x, i) => {
-        const st = this.state, pos = (i - st.q + n) % n;
-        const P = ['transform:none;z-index:3;box-shadow:10px 10px 0 #0B1654', 'transform:translate(-30px,14px) rotate(-4deg) scale(.96);z-index:2;box-shadow:0 18px 40px rgba(11,22,84,.10)', 'transform:translate(34px,26px) rotate(5deg) scale(.92);z-index:1;box-shadow:0 18px 40px rgba(11,22,84,.08)'];
-        let anim = '';
-        if (st.tick && st.dir === 'next' && i === st.last) anim = ';animation:toBack' + (st.tick % 2 ? 'A' : 'B') + ' .8s cubic-bezier(.45,0,.2,1) both';
-        if (st.tick && st.dir === 'prev' && pos === 0) anim = ';animation:fromBack' + (st.tick % 2 ? 'A' : 'B') + ' .8s cubic-bezier(.45,0,.2,1) both';
-        return { text: x.text, role: x.role, org: x.org, hidden: pos !== 0 ? 'true' : 'false', style: P[Math.min(pos, 2)] + anim };
-      }),
-      dots: quotes.map((x, i) => ({ style: i === this.state.q ? 'width:22px;background:#E0141F' : 'width:6px;background:#C9CCDA' })),
-      next: () => this.setState({ last: this.state.q, q: (this.state.q + 1) % n, dir: 'next', tick: (this.state.tick || 0) + 1 }),
-      prev: () => this.setState({ last: this.state.q, q: (this.state.q + n - 1) % n, dir: 'prev', tick: (this.state.tick || 0) + 1 }),
       steps: [
         { n: '01', title: 'Send your logo', body: 'Tell us what you need, how many and by when. WhatsApp or the quote form both work.' },
         { n: '02', title: 'Approve a sample', body: 'We test your product, show you a mockup and make a physical sample for sign-off.' },
